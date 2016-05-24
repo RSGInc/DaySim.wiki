@@ -9,4 +9,11 @@
 * git
 * github
 * msbuild
+* ShiningPanda (for Python)
+* SCM Sync Configuration Plugin (so that changes to the Jenkins job configuration can be checked into Git)
+
+### Plugins configuration
+Each of the ones above need some fairly obvious configuration such as location of Git, location of MSBuild.exe, location of Python
+
+### Next task is to import the Daysim job. This is stored in Git along with the Daysim code. The basic idea is that Jenkins keeps jobs as subfolders (for example in C:\Program Files (x86)\Jenkins\jobs)
 
