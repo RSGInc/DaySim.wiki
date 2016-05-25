@@ -13,7 +13,8 @@
 * SCM Sync Configuration Plugin (so that changes to the Jenkins job configuration can be checked into Git)
 
 ### Plugins configuration
-Each of the ones above need some fairly obvious configuration such as location of Git, location of MSBuild.exe, location of Python
+Each of the ones above need some fairly obvious configuration such as location of Git, location of MSBuild.exe, location of Python.
+Note: the configuration of MSBuild has a weird quirk/bug: Under 'Manage Jenkins'->'Global Tool Configuration'->MSBuild->'Add MSBuild' there is an input for the 'Path to MSBuild'. It is ambiguous whether it means the path to the directory containing MSBuild.exe or the full path to the executable. If you put the full path to the excecutable it shows an error: 'C:\Program Files (x86)\MSBuild\14.0\Bin\MSBuild.exe is not a directory on the Jenkins master (but perhaps it exists on some agents)' **HOWEVER** this is actually what is needed to make it work!
 
 ### Next task is to import the Daysim job. This is stored in Git along with the Daysim code. The basic idea is that Jenkins keeps jobs as subfolders (for example in C:\Program Files (x86)\Jenkins\jobs)
 
