@@ -2,8 +2,10 @@
 * you will need to have administrator access
 * need to install dotnet framework or better used by Daysim. Current is 4.6.1
 * need to install Microsfoft Build Tools. I got them from here: https://www.microsoft.com/en-us/download/details.aspx?id=48159
-* need to install Python 3.x. I recommend Anaconda 3.5+. Needs to be installed for all users and be in path
+* need to install Python 3.x. I recommend Anaconda 3.5+. The Jenkins configuration will need to reference install location so your call whether to install just for yourself or for all users (which will put it at C:\Anaconda3)
 * need to install Jenkins 2.6.x
+* need to install git
+* need to install git-lfs https://git-lfs.github.com/ (large file storage)
 
 ## Plugins for Jenkins:
 * git
