@@ -10,3 +10,4 @@ If the extension is .py or .R I will call python or R passing the file and look 
 
 This has the additional virtue of supporting an arbitrary number of test files so you could have ‘configuration_shadow_pricing_regress.xml’ and ‘configuration_no_shadow_pricing_regress.xml’ and any additional variations (like workSchool) and ALL would be run automatically.
 
+Note: every DaySim configuration file should specify unique output, working, and estimation directories. A reasonable convention is that the directories are prepended with the basename of the configuration file (e.g. configuration_workschool_regress_working).
