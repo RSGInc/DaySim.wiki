@@ -11,3 +11,6 @@ If the extension is .py or .R I will call python or R passing the file and look 
 This has the additional virtue of supporting an arbitrary number of test files so you could have ‘configuration_shadow_pricing_regress.xml’ and ‘configuration_no_shadow_pricing_regress.xml’ and any additional variations (like workSchool) and ALL would be run automatically.
 
 Note: every DaySim configuration file should specify unique output, working, and estimation directories. A reasonable convention is that the directories are prepended with the basename of the configuration file (e.g. configuration_workschool_regress_working).
+
+Note: I learned from Nagendra that the configuration_workschool.xml and configuration.xml DO have the same working directory because the generated shadow_prices are used as input. This should be avoided -- Mark would like to add configuration params for specifying the shadow price input location. I create issue #60 for this
+
