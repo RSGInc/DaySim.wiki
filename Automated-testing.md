@@ -14,7 +14,7 @@ The comparison is not sophisticated. It looks for same set of files with same co
 ##### A difference in outputs is considered  **FAIL**
 When a failure occurs we try to give useful information about what is different.
 ##### If a folder called 'DaySimSummaries_regress exists, we execute R code inside to get a report on the DaySim outputs
-if the regression failed, we also generate a report on the reference outputs so the two can be compared manually. The current DaySim reports are in Excel and it is not possible to compare them easily -- lots of room for better comparison tools and visualization.
+if the regression failed, we also generate a report on the reference outputs so the two can be compared manually. The current DaySim reports are in Excel and it is not possible to compare them easily -- lots of room for better comparison tools and visualization. (Note: The R scripts will be updated to compare two DaySim runs instead of one run against a survey.)
 ###FUTURE
 ##### Integrate with Git.
 * Tag commits with pass or fail info
