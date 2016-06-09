@@ -7,4 +7,14 @@ The comparison is not sophisticated. It looks for same set of files with same co
 When a failure occurs we try to give useful information about what is different.
 ##### If a folder called 'DaySimSummaries_regress exists, we execute R code inside to get a report on the DaySim outputs
 if the regression failed, we also generate a report on the reference outputs so the two can be compared manually. The current DaySim reports are in Excel and it is not possible to compare them easily -- lots of room for better comparison tools and visualization.
+###FUTURE
+##### Integrate with Git.
+* Tag commits with pass or fail info
+* Add version information so that DaySim.exe --version can give better, useful, complete information (version major.minor branch, commit)
+* After a commit to the 'develop' branch, if all tests successful, automatically push to 'master' branch including a fully functional and usefully versioned executable DaySim.exe
+#### Automated communication
+* multiple possible communications strategies - mailing list, websites, slack
+* When a commit occurs with commit message
+* regression test results
+##### Create tools/visualization to allow quick understanding exactly how new outputs differ from reference outputs.
 
