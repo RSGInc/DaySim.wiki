@@ -1,5 +1,3 @@
-#Lightweight Versioning
-
 # Problem
 
 Since most Daysim installations in use (PSRC, Nashville, DVRPC, SFCTA, etc.) share almost the exact same code base, RSG decided to move all the previously branched client versions into the master branch and deal with differences within each class.  When a client specific revision was needed, a new Global.Configuration.CLIENT (such as PSRC) property was added along with any new code.  These client specific code blocks can be found in the sub-model classes as well as the PathType model, which defines how path LOS by mode is calculated.
