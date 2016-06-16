@@ -45,10 +45,10 @@ public void SetUtilities(ISampleItem sampleItem, int sampleFrequency) {
                  return;
          }
            
-       }
+}
             
-       public void SetUtilities_DEFAULT(ISampleItem sampleItem, int sampleFrequency) {}
-       public void SetUtilities_PSRC(ISampleItem sampleItem, int sampleFrequency) {}
+public void SetUtilities_DEFAULT(ISampleItem sampleItem, int sampleFrequency) {}
+public void SetUtilities_PSRC(ISampleItem sampleItem, int sampleFrequency) {}
 ```
    - Copy the default method, or whatever method you want to start with, rename it, and make revisions.
    - It is best to create the switch statement for the minimum configurable unit in order to duplicate as little code as possible.
