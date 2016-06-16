@@ -1,6 +1,6 @@
 [Home](Home)
 
-[User's Guide]
+User's Guide
   - [DaySim Developer's Guide](docs/DaySim Developer's Guide.docx)
   - [DaySim Standard Technical Documentation](docs/DaySim Standard Technical Documentation.docx)
   - [Daysim 2.1 Users Guide](docs/Daysim2.1 Users Guide.xlsx)
