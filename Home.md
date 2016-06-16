@@ -16,3 +16,4 @@ Our current set of significant DaySim software revisions are below:
 
  - [Simplify Data Structures](Simplify Data Structures)
  - [Lightweight Versioning](Lightweight Versioning)
+ - [Speedup and/or distribute](Speedup and/or distribute)
