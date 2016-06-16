@@ -28,55 +28,44 @@ The only sub-models with client specific code blocks currently are the OtherTour
 # Solution
 The proposed solution is to allow versions of methods since it is methods that need to be overridden for lightweight Daysim versioning.  A method versioning system instead of a class-based, code block, or other approach is proposed since gives the developer confidence about the scope of revisions, while at the same time, not requiring class inheritance, which makes the code overly complex for these lightweight revisions.  The proposed solution is to:
 
-   - Add a VERSIONS constant array to each class that needs method versions.  The versions are class (i.e. sub-model and pathtype model) specific so a client installation could use different versions of different methods as needed.
-
-`public static readonly string[] VERSIONS = { "DEFAULT", "PSRC1" };`
-
-   - For each class, add a new property to the properties file with the version being used:
-
-`Global.Configuration.WorkLocationModel.Version = DEFAULT`
-
-   - Replace any method containing a current Global.Configuration.CLIENT (DVRPC, PSRC, Nashville) setting with a simple switch statement that operates on the class specific version setting and calls the default method by default for backwards compatibility:
+   - Add a switch statement to a client specific method based on a global ClientName and default to the default method
+   - Only add when needed
+   - Replace any method containing a current Global.Configuration.CLIENT (DVRPC, PSRC, Nashville) setting with a simple switch statement:
 
 ````
 public void SetUtilities(ISampleItem sampleItem, int sampleFrequency) {
 
-          switch (Global.Configuration.WorkLocationChoice.Version)
-          {
-                    case VERSIONS['DEFAULT']:
-                        SetUtilities_DEFAULT(sampleItem, sampleFrequency);
-                        return;
-                    case VERSIONS['PSRC1']:
-                        SetUtilities_PSRC1(sampleItem, sampleFrequency);
-                        return;
-                    default:
-                        SetUtilities_DEFAULT(sampleItem, sampleFrequency);
-                        return;
-           }
-           
-       }
-            
-       public void SetUtilities_DEFAULT(ISampleItem sampleItem, int sampleFrequency) {}
-       public void SetUtilities_PSRC1(ISampleItem sampleItem, int sampleFrequency) {}
-```
-   - Copy the default method, or whatever method you want to start with, rename it, and make revisions.
-
-The version switch can be added to any method, including RunModel(), SetUtilities(), GetTransitPath(), RunWalkBikeModel() for future walk/bike network LOS revisions, etc.
-
-A slight variation on the approach is to add a single ClientName property instead of a separate property for each method, and then the switch statement would only have extra entries for custom versions, otherwise it would go to the default.
-
-```
-       switch (Global.Configuration.ClientName)
-       {
-             case CLIENTS['PSRC']:
+         switch (Global.Configuration.ClientName)
+         {
+             case 'PSRC':
                  SetUtilities_PSRC(sampleItem, sampleFrequency);
                  return;
              default:
                  SetUtilities_DEFAULT(sampleItem, sampleFrequency);
                  return;
+         }
+           
        }
+            
+       public void SetUtilities_DEFAULT(ISampleItem sampleItem, int sampleFrequency) {}
+       public void SetUtilities_PSRC(ISampleItem sampleItem, int sampleFrequency) {}
 ```
+   - Copy the default method, or whatever method you want to start with, rename it, and make revisions.
+   - It is best to create the switch statement for the minimum configurable unit in order to duplicate as little code as possible.
+
+# Likely Methods 
+The version switch can be added to any method, including:
+  - RunModel()
+  - SetUtilities()
+  - GetTransitPath()
+  - RunWalkBikeModel()
+
+# PathType
+The existing PathType model already has an approach to lightweight versioning which is not used.  In addition to the PathType class, there is a PathTypeModel_override class.  This class is a template for the developer to use for client specific implementations.  In order to use this, Daysim must be recompiled and a new property specifying the PathType class to use must be specified.
+
+Once the method switch statement is added, this class will be deleted.  
 
 # See Also
+These two issues are waiting on lightweight versioning:
   - https://github.com/RSGInc/DaySim/issues/56
   - https://github.com/RSGInc/DaySim/issues/49
