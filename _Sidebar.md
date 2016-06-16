@@ -9,7 +9,7 @@ User's Guide
 
 Continuous Integration System
  - [Automated testing] (Automated testing)
- - [Adding a New Test and/or Region](Creating-regression-tests)
+ - [Adding a New Test](Adding a New Test)
  - [Test Server Setup](Test Server Setup)
 
 Development Roadmap
