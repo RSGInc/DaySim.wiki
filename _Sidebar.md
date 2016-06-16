@@ -8,3 +8,5 @@ Testing System
  - [Creating regression tests](Creating-regression-tests)
 
 [Development Roadmap](Development Roadmap)
+  - [Simplify Data Structures](Simplify Data Structures)
+  - [Lightweight Versioning](Lightweight Versioning)
