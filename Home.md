@@ -3,7 +3,7 @@
 Daysim is a travel demand microsimulation software package that works in conjunction with any of a number of traffic and transit assignment packages to forecast a population’s response to changes in transport infrastructure or policy.  Daysim uses an integrated system of discrete choice models to simulate long term choices for each household, and the activity and travel choices for a 24 hour period for each household member. It uses 48 half-hour time periods across the day as the basic units of temporal resolution, and uses either individual parcels of land or block-sized microzones as the basic units of spatial resolution.  
 
 ## User's Guide
- - [User's Guide[(Users Guide)
+ - [User's Guide](Users Guide)
 
 ## Continuous Integration System
  - [Automated testing] (Automated testing)
