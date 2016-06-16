@@ -4,8 +4,12 @@ Daysim is a travel demand microsimulation software package that works in conjunc
 
 ## User's Guide
 The Daysim User's Guide contains information on the models, the software architecture, the input files, and the output files. 
- - [User's Guide](Users Guide)
-
+  - [DaySim Developer's Guide](docs/DaySim Developer's Guide.docx)
+  - [DaySim Standard Technical Documentation](docs/DaySim Standard Technical Documentation.docx)
+  - [Daysim 2.1 Users Guide](docs/Daysim2.1 Users Guide.xlsx)
+  - [Daysim 2.0 Users Guide](docs/Daysim2.0 Users Guide.xlsx)
+  - [Daysim 1.8 Users Guide](docs/Daysim1.8 Users Guide.xlsx)
+ 
 ## Continuous Integration System
 Daysim is under continuous integration, which means revisions to the software are automatically checked against a set of tests to ensure the revisions are working correctly.  Our test system contains multiple regional Daysim models in order to get good test coverage.  More information on the test system is below.
 
