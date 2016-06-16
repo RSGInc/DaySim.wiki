@@ -14,8 +14,8 @@ The Daysim User's Guide contains information on the models, the software archite
 Daysim is under continuous integration, which means revisions to the software are automatically checked against a set of tests to ensure the revisions are working correctly.  Our test system contains multiple regional Daysim models in order to get good test coverage.  More information on the test system is below.
 
  - [Automated testing] (Automated testing)
- - [Testing](Testing)
  - [Creating regression tests](Creating-regression-tests)
+ - [Test Server Setup](Test Server Setup)
 
 ## Development Road map
 Our current set of significant DaySim software revisions are below:
