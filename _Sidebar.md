@@ -1,6 +1,6 @@
 [Home](Home)
 
-User's Guide
+[User's Guide](UsersGuide)
 
 Testing System
  - [Automated testing] (Automated testing)
