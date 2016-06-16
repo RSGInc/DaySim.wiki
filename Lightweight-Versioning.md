@@ -1,7 +1,5 @@
 #Lightweight Versioning
 
-From [PSRC Daysim Project](https://github.com/psrc/Daysim/issues/5)
-
 # Problem
 
 Since most Daysim installations in use (PSRC, Nashville, DVRPC, SFCTA, etc.) share almost the exact same code base, RSG decided to move all the previously branched client versions into the master branch and deal with differences within each class.  When a client specific revision was needed, a new Global.Configuration.CLIENT (such as PSRC) property was added along with any new code.  These client specific code blocks can be found in the sub-model classes as well as the PathType model, which defines how path LOS by mode is calculated.
@@ -12,6 +10,8 @@ This approach of adding client specific code blocks works ok, but gets a little 
   1. Sometimes multiple client checks are needed in multiple spots
 
 Since the client specific code blocks to-date have only been in the sub-model utility specifications and path type class, it makes sense to add a simple versioning system that will work for multiple clients and even multiple versions (for example if Nashville wants a Nashville version 2 code change).  
+
+# Example
 To better understand the problem, here is the list of current client specific code blocks:
   1. Daysim\ChoiceModels\Default\Models\OtherTourDestinationModel.cs(322):  if (Global.Configuration.PSRC == true) {
   1. Daysim\ChoiceModels\Default\Models\WorkLocationModel.cs(253):  if (Global.Configuration.PSRC == true) {
@@ -27,7 +27,7 @@ To better understand the problem, here is the list of current client specific co
 
 The only sub-models with client specific code blocks currently are the OtherTourDestinationModel and WorkLocationModel model, which both contain client code blocks in SetUtilities.  The Engine and HDF5SkimFileReader classes should be cleaned up so the “PSRC” code block is made a generic property that anyone can use (i.e. they should be renamed to LoadNodeDistancesFromHDF5 and ScaleHDF5SkimValues for example).  The PathTypeModel has all three client specific code blocks, but only in the GetTransitPath method.  
 
-# Proposed Solution
+# Solution
 The proposed solution is to allow versions of methods since it is methods that need to be overridden for lightweight Daysim versioning.  A method versioning system instead of a class-based, code block, or other approach is proposed since gives the developer confidence about the scope of revisions, while at the same time, not requiring class inheritance, which makes the code overly complex for these lightweight revisions.  The proposed solution is to:
 
    - Add a VERSIONS constant array to each class that needs method versions.  The versions are class (i.e. sub-model and pathtype model) specific so a client installation could use different versions of different methods as needed.
@@ -78,3 +78,7 @@ A slight variation on the approach is to add a single ClientName property instea
                  return;
        }
 ```
+
+# See Also
+  - https://github.com/RSGInc/DaySim/issues/56
+  - https://github.com/RSGInc/DaySim/issues/49
