@@ -8,7 +8,7 @@ User's Guide
   - [1.8 Users Guide](docs/Daysim1.8 Users Guide.xlsx)
 
 Continuous Integration System
- - [Automated testing] (Automated testing)
+ - [Our Automated Testing System](Our Automated Testing System)
  - [Adding a New Test](Adding a New Test)
  - [Test Server Setup](Test Server Setup)
 
