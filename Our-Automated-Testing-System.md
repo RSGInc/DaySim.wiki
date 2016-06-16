@@ -1,3 +1,19 @@
+Daysim is under continuous integration, which means revisions to the software are automatically checked against a set of tests in order to ensure revisions are working correctly. Our test system contains multiple regional Daysim models in order to get good test coverage.  
+
+## Regions Tested
+The current Daysim models included in the test system are:
+  - [Chattanooga](https://github.com/RSGInc/chattanooga_daysim_test)
+  - [Nashville](https://github.com/RSGInc/nashvilleabm)
+  - [PSRC](https://github.com/RSGInc/psrc_daysim_test)
+  - [SACOG](https://github.com/RSGInc/sacog_daysim_test)
+  - [DVRPC](https://github.com/RSGInc/dvrpc_daysim_test)
+
+and soon:
+  - [SFCTA](https://github.com/RSGInc/sfcta_daysim_test)
+  - Jacksonville
+  - Tampa
+  - Copenhagen (Actum)
+
 ##### A test server with tool for monitoring changes to the DaySim codebase has been configured (Jenkins monitoring GitHub)
 * Plan is for all RSG DaySim client regional data to have a separate GitHub repository (can be private)
 * The test server will 'clone' each client's model data
