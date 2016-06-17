@@ -1,16 +1,24 @@
-It is expected that every Daysim regional data folder will be stored in its own GitHub repository.
+The steps to add a new test (i.e. region with tests) are below
 
-Any server that is setup as a Jenkins test folder will have a folder called 'regional_data' in a fixed specified location that the Jenkins server will be configured to send as a parameter to the python script regress_subfolders.py which is included in the DaySim code GitHub repo.
+### Create repository
+  - Create a GitHub repository call '<region>_daysim_test'.  If within RSG, create a private repository.
 
-This will look in all subdirectories of 'regional_data' for any file that has ‘_regress’ in the file name right before the extension (e.g. configuration_regress.xml)
+### Commit inputs and outputs
+  - Confirm that the setup works with the latest Daysim build before pushing it to GitHub!
+  - Set a small sample rate so the test runs faster than a model run
+  - Commit all inputs required to run Daysim; you will likely need [Git LFS](https://git-lfs.github.com)
+  - Commit all outputs from your run since these are used for testing
 
-If the extension is .xml or .properties it will assume this is a DaySim configuration file and run DaySim
+### Create Daysim summaries regression test inputs
+  - Copy the DaySimSummaries_regress folder from another Daysim test repository such as [PSRC](https://github.com/RSGInc/psrc_daysim_test)
+  - Configure to work with your region - i.e. set districts, make sure the skim reader works with your skim formats, etc
+  - Use the Daysim output files as the survey input files as well.  This is done by copying the Daysim output files into the data folder with the file names referenced in the config folder.
+  - Successfully run main.R and keep the output files
+  - Commit the whole folder to the repository for testing
 
-If the extension is .py or .R I will call python or R passing the file and look for return code of 0 to indicate passing. Note: this would require that ‘python’ and ‘Rscript’ be in your path.
+### Clone the repository to the test server
+  - Clone the repository to the Daysim test server [regression test folder](https://github.com/RSGInc/DaySim/wiki/Our%20Automated%20Testing%20System)
 
-This has the additional virtue of supporting an arbitrary number of test files so you could have ‘configuration_shadow_pricing_regress.xml’ and ‘configuration_no_shadow_pricing_regress.xml’ and any additional variations (like workSchool) and ALL would be run automatically.
-
-Note: every DaySim configuration file should specify unique output, working, and estimation directories. A reasonable convention is that the directories are prepended with the basename of the configuration file (e.g. configuration_workschool_regress_working).
-
-Note: I learned from Nagendra that the configuration_workschool.xml and configuration.xml DO have the same working directory because the generated shadow_prices are used as input. This should be avoided -- Mark would like to add configuration params for specifying the shadow price input location. I create issue #60 for this
-
+### Run test system
+  - Run Jenkins to confirm your new test runs - both Daysim and the DaySim summaries
+  - Your test is now part of the continuous integration system and will be run every time someone commits a change to Daysim!
