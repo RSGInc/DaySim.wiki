@@ -35,6 +35,8 @@ We plan to add the following regions at a later date:
   - Tampa
   - Copenhagen (Actum)
 
+The steps to add a new test are [here](Adding a New Test).
+
 ## Still To Do
 The remaining steps to complete our continuous integration system are:
   - Auto pull region test data differences from Git when running the tests instead of doing it manually
