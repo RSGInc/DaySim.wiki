@@ -19,6 +19,9 @@ The steps to add a new test (i.e. region with tests) are below.
 ### Clone the repository to the test server
   - Clone the repository to the Daysim test server [regression test folder](https://github.com/RSGInc/DaySim/wiki/Our%20Automated%20Testing%20System)
 
-### Run test system
+### Run test system to confirm the new test works
   - Run Jenkins to confirm your new test runs - both Daysim and the DaySim summaries
-  - Your test is now part of the continuous integration system and will be run every time someone commits a change to Daysim!
+      - Log in to Jenkins
+      - Select the Daysim job
+      - Select build now from the menu on the left
+  - If pass, your test is now part of the continuous integration system and will be run every time someone commits a change to Daysim!
