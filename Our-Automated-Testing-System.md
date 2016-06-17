@@ -10,7 +10,7 @@ Daysim is under continuous integration, which means revisions to the software ar
       - If extension is '.properties' or '.xml', DaySim is called on that file and the output folder parameters are overridden to store results in regression specific results location  
       - If extension is .py or .R, Python or R will be executed to run custom test/reporting scripts
   - The results of the test(s) are returned to Jenkins, and the job is reported as pass or fail
-  - Still To Do:
+  - **Still To Do**:
       - If pass, notify listeners on #daysim slack channel and re-build Daysim with version # and commit the exe
       - If fail, notify listeners on #daysim slack channel
 
