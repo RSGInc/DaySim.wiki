@@ -34,7 +34,7 @@ We plan to add the following regions at a later date:
   - Copenhagen (Actum)
 
 ## Still To Do
-There are a number of remaining integration steps to complete in our continuous integration system
+The remaining steps to complete our continuous integration system are:
   - Auto pull region test data differences from Git when running the tests instead of doing it manually
   - Tag commits with pass or fail info
   - After a commit to the 'develop' branch, if all tests successful, automatically push to 'master' branch including a fully functional and usefully versioned executable DaySim.exe
