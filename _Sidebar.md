@@ -16,6 +16,7 @@ Development Roadmap
   - [Simplify Data Structures](Simplify Data Structures)
   - [Lightweight Versioning](Lightweight Versioning)
   - [Speedup Daysim](Speedup Daysim)
+  - [Parking location choice model](Parking location choice model)
 
 Maintenance
   - [Maintenance](Maintenance)
