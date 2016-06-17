@@ -11,6 +11,7 @@ Continuous Integration System
  - [Our Automated Testing System](Our Automated Testing System)
  - [Adding a New Test](Adding a New Test)
  - [Test Server Setup](Test Server Setup)
+ - [Committing to Daysim](Committing-to-Daysim)
 
 Development Roadmap
   - [Simplify Data Structures](Simplify Data Structures)
