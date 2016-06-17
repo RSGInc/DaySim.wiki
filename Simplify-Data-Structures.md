@@ -19,7 +19,7 @@ Tour, TourWrapper, ActumTour, ActumTourWrapper - actual objects
   - remove all the interfaces - ITour, ITourWrapper, IActumTour, IActumTourWrapper
   - remove the Actum specific classes - ActumTour, ActumTourWrapper
   - from now on, add any new fields and methods to only Tour and TourWrapper since these are the only remaining classes
-  - previously the tour class fields were also used for specifying what fields to read and write when doing tour I/O.  This will be different in the future, so the tour field can contain stuff that is not required for the specific implementation.  Moving forward, what fields are actually in the input file will specify what fields to read in, and any non-null fields will be written out.  The domain model classes will therefore contain all fields required for all Daysim implementations, but the input files don't have to. 
+  - previously the tour class fields were also used for specifying what fields to read and write when doing tour I/O.  This will be different in the future, so the tour class can contain stuff that is not required for the specific implementation.  Moving forward, what fields are actually in the input file will specify what fields to read in, and any non-null fields will be written out.  The domain model classes will therefore contain all fields required for all Daysim implementations, but the input files don't have to. 
   - from now on, developers don't remove or override fields, they only add additional fields if needed.
   - LATER: we will add Actum fields and methods back in to Tour and TourWrapper once Actum is funded again.
 
