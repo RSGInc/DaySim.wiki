@@ -19,6 +19,5 @@ Each of the above items need some fairly obvious configuration such as location 
 
 Note the configuration of MSBuild has a weird quirk/bug: Under 'Manage Jenkins'->'Global Tool Configuration'->MSBuild->'Add MSBuild' there is an input for the 'Path to MSBuild'. It is ambiguous whether it means the path to the directory containing MSBuild.exe or the full path to the executable. If you put the full path to the excecutable it shows an error: 'C:\Program Files (x86)\MSBuild\14.0\Bin\MSBuild.exe is not a directory on the Jenkins master (but perhaps it exists on some agents)' **HOWEVER** this is actually what is needed to make it work!
 
-### Setup a Daysim job
-This is stored in Git along with the Daysim code.  Jenkins keeps jobs as subfolders (for example in C:\Program Files (x86)\Jenkins\jobs)
-
+### Setup a Daysim job for Jenkins to run
+The Daysim test job is stored in Git along with the Daysim code.  It is a Python program.  Jenkins keeps jobs as subfolders.
