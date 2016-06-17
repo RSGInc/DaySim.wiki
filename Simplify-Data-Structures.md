@@ -13,7 +13,7 @@ Tour, TourWrapper, ActumTour, ActumTourWrapper - actual objects
 
  - Tour contains just fields and defines what the input file and output file for a tour contains.
  - TourWrapper contains all the additional logic, methods, etc around the basic tour class
- - The Actum classes just add additional Actum fields and methods
+ - The Actum classes just adds additional Actum fields and methods
 
 ## Solution
   - remove all the interfaces - ITour, ITourWrapper, IActumTour, IActumTourWrapper
