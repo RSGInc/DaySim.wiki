@@ -23,6 +23,7 @@ Our current set of significant DaySim software revisions are below:
  - [Simplify Data Structures](Simplify Data Structures)
  - [Lightweight Versioning](Lightweight Versioning)
  - [Speedup Daysim](Speedup Daysim)
+ - [Parking location choice model](Parking location choice model)
 
 ## Maintenance Program
 RSG offers a Daysim maintenance program to ensure your regional implementation of Daysim stays current and works with new updates.  
