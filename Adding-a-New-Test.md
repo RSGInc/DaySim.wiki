@@ -33,6 +33,6 @@ DAYSIM_SUMMARIES_OUTPUTS = $daysim_summaries_outputs  # "output"
       - Log in to Jenkins
       - Select the Daysim job
       - Select Build Now from the menu on the left
-  - Review the build log reviewing the Console Output
+  - Review the build log by selecting Console Output
   - If pass, your test is now part of the continuous integration system and will be run every time someone commits a change to Daysim!
   
