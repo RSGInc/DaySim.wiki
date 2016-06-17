@@ -5,6 +5,7 @@ The steps to add a new test (i.e. region with tests) are below.
 
 ### Commit inputs and outputs
   - Confirm that the setup works with the latest Daysim build before pushing it to GitHub!
+  - Daysim needs to be run from the same folder as the configuration file
   - Set a small sample rate so the test runs faster than a model run
   - Commit all inputs required to run Daysim; you will likely need [Git LFS](https://git-lfs.github.com)
   - Commit all outputs from your run since these are used for testing
