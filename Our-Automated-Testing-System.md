@@ -1,4 +1,4 @@
-Daysim is under continuous integration, which means revisions to the software are automatically checked against a set of tests in order to ensure revisions are working correctly. Our test system contains multiple regional Daysim models in order to get good test coverage.  
+Daysim is under continuous integration, which means revisions to the software are automatically checked against a set of tests in order to ensure revisions are working correctly. Our test system contains [multiple regional Daysim models](#regions-automatically-tested) in order to get good test coverage.  
 
 ## Overview
   - The open source [Jenkins](https://jenkins.io/) automation (test) server is running on wrjmdlppw01 at http://localhost:8080
