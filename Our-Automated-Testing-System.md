@@ -3,7 +3,7 @@ Daysim is under continuous integration, which means revisions to the software ar
 ## Overview
   - The open source [Jenkins](https://jenkins.io/) automation (test) server is running on wrjmdlppw01 at http://localhost:8080
   - Jenkins listens for changes to the [DaySim project](https://github.com/RSGInc/DaySim) on GitHub and whenever the code changes, Jenkins runs the Daysim test job
-  - All the required inputs to run just Daysim for a region and also on GitHub, in regions specific private test repositories
+  - All the required inputs to run just Daysim for a region and also on GitHub, in [region specific private test repositories](#regions-automatically-tested) 
   - Each of these region specific test repositories are cloned to wrjmdlppw01\E\rd.  The user must manually clone the repos to this local folder using Git tools.
   - The Daysim test job runs a [Python program](https://github.com/RSGInc/DaySim/blob/develop/Daysim.Tests/Daysim.Tests.external/compare_output_directories/regress_subfolders.py) that does the following:
       - Recursively looks through the root directory for any file matching \*_regress.\*
