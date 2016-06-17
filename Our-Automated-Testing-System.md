@@ -39,6 +39,6 @@ The remaining steps to complete our continuous integration system are:
   - Tag commits with pass or fail info
   - After a commit to the 'develop' branch, if all tests successful, automatically push to 'master' branch including a fully functional and usefully versioned executable DaySim.exe
   - After a successful build and test, add version information so that DaySim.exe --version can give better, useful, complete information (version major.minor branch, commit) 
-  - Connect our [Daysim slack channel](https://rsgdev.slack.com/messages/daysim/) up to Jenkins to inform subscribers of builds, test results, etc. 
+  - Connect our [Daysim slack channel](https://rsgdev.slack.com/messages/daysim/) to Jenkins to inform subscribers of builds, test results, etc. 
   - Potentially create tools/visualization to allow quick understanding exactly how new outputs differ from reference outputs.
 
