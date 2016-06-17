@@ -16,6 +16,7 @@ Daysim is under continuous integration, which means revisions to the software ar
  - [Our Automated Testing System] (Our Automated Testing System)
  - [Adding a New Test](Adding a New Test)
  - [Test Server Setup](Test Server Setup)
+ - [Committing to Daysim](Committing-to-Daysim)
 
 ## Development Road map
 Our current set of significant DaySim software revisions are below:
