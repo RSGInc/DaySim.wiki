@@ -1,4 +1,4 @@
-The steps to add a new test (i.e. region with tests) are below
+The steps to add a new test (i.e. region with tests) are below.
 
 ### Create repository
   - Create a GitHub repository call '<region>_daysim_test'.  If within RSG, create a private repository.
