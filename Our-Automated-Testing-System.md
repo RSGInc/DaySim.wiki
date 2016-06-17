@@ -1,19 +1,5 @@
 Daysim is under continuous integration, which means revisions to the software are automatically checked against a set of tests in order to ensure revisions are working correctly. Our test system contains multiple regional Daysim models in order to get good test coverage.  
 
-## Regions Automatically Tested
-The current Daysim models included in the test system are:
-  - [Nashville](https://github.com/RSGInc/nashvilleabm)
-  - [PSRC](https://github.com/RSGInc/psrc_daysim_test)
-  - [SACOG](https://github.com/RSGInc/sacog_daysim_test)
-  - [DVRPC](https://github.com/RSGInc/dvrpc_daysim_test)
-  - [Chattanooga](https://github.com/RSGInc/chattanooga_daysim_test)
-
-We plan to add the following regions at a later date:
-  - [SFCTA](https://github.com/RSGInc/sfcta_daysim_test)
-  - Jacksonville
-  - Tampa
-  - Copenhagen (Actum)
-
 ## Overview
   - The open source [Jenkins](https://jenkins.io/) automation (test) server is running on wrjmdlppw01 at http://localhost:8080
   - Jenkins listens for changes to the [DaySim project](https://github.com/RSGInc/DaySim) on GitHub and whenever the code changes, Jenkins runs the Daysim test job
@@ -32,6 +18,20 @@ The comparison is not sophisticated. It looks for same set of files with same co
 When a failure occurs we try to give useful information about what is different.
 ##### If a folder called 'DaySimSummaries_regress exists, we execute R code inside to get a report on the DaySim outputs
 if the regression failed, we also generate a report on the reference outputs so the two can be compared manually. The current DaySim reports are in Excel and it is not possible to compare them easily -- lots of room for better comparison tools and visualization. (Note: The R scripts will be updated to compare two DaySim runs instead of one run against a survey.)
+
+## Regions Automatically Tested
+The current Daysim models included in the test system are:
+  - [Nashville](https://github.com/RSGInc/nashvilleabm)
+  - [PSRC](https://github.com/RSGInc/psrc_daysim_test)
+  - [SACOG](https://github.com/RSGInc/sacog_daysim_test)
+  - [DVRPC](https://github.com/RSGInc/dvrpc_daysim_test)
+  - [Chattanooga](https://github.com/RSGInc/chattanooga_daysim_test)
+
+We plan to add the following regions at a later date:
+  - [SFCTA](https://github.com/RSGInc/sfcta_daysim_test)
+  - Jacksonville
+  - Tampa
+  - Copenhagen (Actum)
 
 ## Still To Do
 There are a number of remaining integration steps to complete in our continuous integration system
