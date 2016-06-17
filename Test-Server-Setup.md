@@ -1,4 +1,3 @@
-# Daysim Testing Server Setup
 * you need administrator access
 * install dotnet framework or better used by Daysim. Current is 4.6.1
 * install Microsoft Build Tools: https://www.microsoft.com/en-us/download/details.aspx?id=48159
