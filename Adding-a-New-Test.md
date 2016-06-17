@@ -22,7 +22,7 @@ DAYSIM_NEW_OUTPUTS = $daysim_new_outputs  # "../outputs"
 DAYSIM_REFERENCE_OUTPUTS = $daysim_reference_outputs  # "output"
 DAYSIM_SUMMARIES_OUTPUTS = $daysim_summaries_outputs  # "output"
 ```
-  - Successfully run main.R and keep the output files since these will be commited since they are required to exist when running the R programs
+  - Successfully run main.R and keep the output files since these need to be committed as well
   - Commit the whole folder to the repository for testing
 
 ### Clone the repository to the test server
