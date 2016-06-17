@@ -7,8 +7,8 @@ Daysim is under continuous integration, which means revisions to the software ar
   - Each of these region specific test repositories are cloned to wrjmdlppw01\E\rd.  The user must manually clone the repos to this local folder using Git tools.
   - The Daysim test job runs a [Python program](https://github.com/RSGInc/DaySim/blob/develop/Daysim.Tests/Daysim.Tests.external/compare_output_directories/regress_subfolders.py) that does the following:
       - Recursively looks through the root directory for any file matching \*_regress.\*
-      - If extension is '.properties' or '.xml', DaySim is called on that file and the output folder parameters are overridden to store results in regression specific results location  
-      - If extension is .py or .R, Python or R will be executed to run custom test/reporting scripts
+      - If the file extension is '.properties' or '.xml', DaySim is called on that file and the output folder parameters are overridden to store results in regression specific results location  
+      - If the file extension is .py or .R, Python or R will be executed to run custom test/reporting scripts
   - The results of the test(s) are returned to Jenkins, and the job is reported as pass or fail
   - **Still To Do**:
       - If pass, notify listeners on #daysim slack channel and re-build Daysim with version # and commit the exe
