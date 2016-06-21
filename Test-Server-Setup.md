@@ -21,3 +21,5 @@ Note the configuration of MSBuild has a weird quirk/bug: Under 'Manage Jenkins'-
 
 ### Setup a Daysim job for Jenkins to run
 The Daysim test job is stored in Git along with the Daysim code.  It is a Python program.  Jenkins keeps jobs as subfolders.
+
+python Daysim.Tests\Daysim.Tests.external\compare_output_directories\regress_subfolders.py --regional_data_directory "e:\rd\psrc_days_test-git" 
