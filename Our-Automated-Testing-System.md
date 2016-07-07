@@ -4,12 +4,11 @@ Daysim is under continuous integration, which means revisions to the software ar
   - The open source [Jenkins](https://jenkins.io/) automation (test) server is running on wrjmdlppw01 at http://localhost:8080
   - Jenkins listens for changes to the [DaySim project](https://github.com/RSGInc/DaySim) on GitHub and whenever the code changes, Jenkins runs the Daysim test job
   - All the required inputs to run just Daysim for a region and also on GitHub, in [region specific private test repositories](#regions-automatically-tested) 
-  - Each of these region specific test repositories are cloned to wrjmdlppw01\E\rd.  The user must manually clone the repos to this local folder using Git tools.
+  - Each of these region specific test repositories are cloned to wrjmdlppw01\E\rd.  Currently the user must manually clone the repos to this local folder using Git tools.
   - The Daysim test job runs a [Python program](https://github.com/RSGInc/DaySim/blob/develop/Daysim.Tests/Daysim.Tests.external/compare_output_directories/regress_subfolders.py) that does the following:
       - Recursively looks through the root directory for any file matching \*_regress.\*
-      - If the file extension is '.properties' or '.xml', DaySim is called on that file and the output folder parameters are overridden to store results in regression specific results location  
-      - If the file extension is .py or .R, Python or R will be executed to run custom test/reporting scripts
-      - If the folder name is DaySimSummaries_regress, the daysim_output_config.template file is de-templified and saved to daysim_output_config.R and then main.R is called to produce the Daysim summaries
+      - If the file extension is '.properties' or '.xml', DaySim is called with that config file and the output folder parameters are overridden to store results in a regression specific results location  
+      - If the folder name is DaySimSummaries_regress, the [daysim_output_config.template file](https://github.com/RSGInc/DaySim/blob/master/DaySim.Tests/DaySim.Tests.external/DaySimSummaries_regress/daysim_output_config.template) is de-templified and saved to daysim_output_config.R and then main.R is called to produce the Daysim summaries
   - The results of the test(s) are returned to Jenkins, and the job is reported as pass or fail
   - **Still To Do**:
       - If pass, notify listeners on #daysim slack channel and re-build Daysim with version # and commit the exe
@@ -29,9 +28,9 @@ The current Daysim models included in the test system are:
   - [SACOG](https://github.com/RSGInc/sacog_daysim_test)
   - [DVRPC](https://github.com/RSGInc/dvrpc_daysim_test)
   - [Chattanooga](https://github.com/RSGInc/chattanooga_daysim_test)
+  - [SFCTA](https://github.com/RSGInc/sfcta_daysim_test)
 
 We plan to add the following regions at a later date:
-  - [SFCTA](https://github.com/RSGInc/sfcta_daysim_test)
   - Jacksonville
   - Tampa
   - Copenhagen (Actum)
@@ -42,7 +41,6 @@ The steps to add a new test are [here](Adding a New Test).
 The remaining steps to complete our continuous integration system are:
   - After a commit to the 'develop' branch, if all tests successful, automatically push to 'master' branch including a fully functional and usefully versioned executable DaySim.exe
   - After a successful build and test, add version information so that DaySim.exe --version can give better, useful, complete information (version major.minor branch, commit) 
-  - Connect our [Daysim slack channel](https://rsgdev.slack.com/messages/daysim/) to Jenkins to inform subscribers of builds, test results, etc. 
   - Auto pull region test data differences from Git when running the tests instead of doing it manually
   - Potentially create tools/visualization to allow quicker understanding of output differences.
 
