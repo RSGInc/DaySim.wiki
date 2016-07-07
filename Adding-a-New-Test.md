@@ -12,10 +12,10 @@ The steps to add a new test (i.e. region with tests) are below.
   - Commit all outputs from your run since these are used for testing
 
 ### Create Daysim summaries regression test inputs
-  - Copy the DaySimSummaries_regress folder from another Daysim test repository such as [PSRC](https://github.com/RSGInc/psrc_daysim_test)
-  - Configure it to work with your region - i.e. set districts, make sure the skim reader works with your skim formats, etc
-  - The daysim_output_config.template file will be de-templified and saved to daysim_output_config.R by the regression test system.  Configure the .R version and test running main.R to ensure it works.
-  - Use the Daysim output files as the survey/reference input files as well.  This is done by copying the Daysim output files into the data folder with the file names referenced in the config folder.  This can also be done by setting DAYSIM_REFERENCE_OUTPUTS to the same folder as DAYSIM_NEW_OUTPUTS, as shown below:
+  - Copy the DaySimSummaries_regress folder from [this repository](https://github.com/RSGInc/DaySim/tree/master/DaySim.Tests/DaySim.Tests.external/DaySimSummaries_regress)
+  - Configure it to work with your region by editing the daysim_output_config.template file settings at the top, rename the script to .R
+  - Run main.R to ensure the summaries work.
+  - Use the Daysim output files as the survey/reference input files as well.  This is done by setting DAYSIM_REFERENCE_OUTPUTS to the same folder as DAYSIM_NEW_OUTPUTS, as shown below:
 
 ```
 DAYSIM_NEW_OUTPUTS = $daysim_new_outputs  # "../outputs"
