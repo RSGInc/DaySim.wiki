@@ -42,5 +42,4 @@ The remaining steps to complete our continuous integration system are:
   - After a commit to the 'develop' branch, if all tests successful, automatically push to 'master' branch including a fully functional and usefully versioned executable DaySim.exe
   - After a successful build and test, add version information so that DaySim.exe --version can give better, useful, complete information (version major.minor branch, commit) 
   - Auto pull region test data differences from Git when running the tests instead of doing it manually
-  - Potentially create tools/visualization to allow quicker understanding of output differences.
 
