@@ -12,3 +12,17 @@ In order to run Daysim with a region specific DLL, you need to add the following
 CustomizationDll=PSRC.dll
 ```
 
+# Adding Region Specific Code
+
+The best way to add region specific code is to copy one of the existing region specific projects, rename it, and revise it as needed.  
+
+The key thing to consider when doing so is where to put the region specific method that you will override since it should be useful to other potential future users who might also need to override some of Daysim's logic.  
+
+In addition, it is important to make the method as generic as possible and pass in all the likely required objects for future users as well so they simply override the code within the method, as opposed to redefine the interface between Daysim and the region specific solution.  
+
+Since Daysim users cannot write to the repository, the workflow for adding region specific overrides is to:
+  - Fork the repo
+  - Make your changes
+  - Test your changes
+  - Issue a pull request
+  - RSG will then merge your changes into develop and the master once the tests pass 
