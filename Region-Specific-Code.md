@@ -25,4 +25,5 @@ Since Daysim users cannot write to the repository, the workflow for adding regio
   - Make your changes
   - Test your changes
   - Issue a pull request
-  - RSG will then merge your changes into develop and the master once the tests pass 
+  - RSG will merge your changes into the develop branch
+  - The CI server will merge the changes into master once the tests pass 
