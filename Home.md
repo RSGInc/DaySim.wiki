@@ -26,6 +26,7 @@ Daysim is under continuous integration, which means revisions to the software ar
  - [Adding a New Test](Adding a New Test)
  - [Test Server Setup](Test Server Setup)
  - [Committing to Daysim](Committing-to-Daysim)
+ - [Easy Regression Tests](Easy-Regression-Tests)
 
 ## Region Specific Code
 Daysim can be customized for region specific modeling by creating a region specific DLL
@@ -42,5 +43,4 @@ Our current plan for significant DaySim software revisions consists of:
  - Speedup Daysim
    - [profile](https://github.com/RSGInc/DaySim/issues/33)
    - [distribute](https://github.com/RSGInc/DaySim/issues/6)
- - Parking location choice model
-   - See the [SFCTA Daysim model](https://github.com/mabcal/daysim-sfcta) development project
+ - Parking location choice model as part of the [SFCTA Daysim model](https://github.com/mabcal/daysim-sfcta) development project
