@@ -9,7 +9,7 @@ Daysim is under continuous integration, which means revisions to the software ar
       - Recursively looks through the root directory for any file matching \*_regress.\*
       - If the file extension is '.properties' or '.xml', DaySim is called with that config file and the output folder parameters are overridden to store results in a regression specific results location  
       - If the folder name is DaySimSummaries_regress, the [daysim_output_config.template file](https://github.com/RSGInc/DaySim/blob/master/DaySim.Tests/DaySim.Tests.external/DaySimSummaries_regress/daysim_output_config.template) is de-templified and saved to daysim_output_config.R and then main.R is called to produce the Daysim summaries
-  - The results of the test(s) are returned to Jenkins, and the job is reported as pass or fail.  The status of the job is used to set the ]GitHub branch status](https://github.com/RSGInc/DaySim/branches) as well
+  - The results of the test(s) are returned to Jenkins, and the job is reported as pass or fail.  The status of the job is used to set the [GitHub branch status](https://github.com/RSGInc/DaySim/branches) as well
   - If pass, Jenkins merges the revisions into master
   - If fail, Jenkins sets the branch status to fail and nothing is merged into master
 
