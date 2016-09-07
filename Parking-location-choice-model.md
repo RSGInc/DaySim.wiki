@@ -1,1 +1,0 @@
-This is part of the SFCTA model development effort - https://github.com/mabcal/daysim-sfcta
