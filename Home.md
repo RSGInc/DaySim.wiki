@@ -27,9 +27,13 @@ Daysim is under continuous integration, which means revisions to the software ar
  - [Committing to Daysim](Committing-to-Daysim)
 
 ## Region Specific Code
-Our current set of significant DaySim software revisions are below:
+Daysim can be customized for region specific modeling by creating a regional specific DLL
+with methods that override the default behavior.  See [Region Specific Code](Region Specific Code)
+for more information.
 
- - [Region Specific Code](Region Specific Code)
+## Development Roadmap
+Our current plan for significant DaySim software revisions consists of:
+
  - [Simplify Data Structures](Simplify Data Structures)
  - [Speedup Daysim](Speedup Daysim)
  - [Parking location choice model](Parking location choice model)
