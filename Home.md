@@ -32,6 +32,9 @@ Daysim can be customized for region specific modeling by creating a region speci
 with methods that override default behavior.  See [Region Specific Code](Region Specific Code)
 for more information.
 
+## Maintenance Program
+RSG offers a Daysim [maintenance](Maintenance) program to ensure your regional implementation of Daysim stays current and works with new updates.
+
 ## Development Roadmap
 Our current plan for significant DaySim software revisions consists of:
 
@@ -41,8 +44,3 @@ Our current plan for significant DaySim software revisions consists of:
    - [distribute](https://github.com/RSGInc/DaySim/issues/6)
  - Parking location choice model
    - See the [SFCTA Daysim model](https://github.com/mabcal/daysim-sfcta) development project
-
-
-## Maintenance Program
-RSG offers a Daysim maintenance program to ensure your regional implementation of Daysim stays current and works with new updates.  
- - [Maintenance](Maintenance)
