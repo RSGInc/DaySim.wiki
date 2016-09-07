@@ -27,8 +27,8 @@ Daysim is under continuous integration, which means revisions to the software ar
  - [Committing to Daysim](Committing-to-Daysim)
 
 ## Region Specific Code
-Daysim can be customized for region specific modeling by creating a regional specific DLL
-with methods that override the default behavior.  See [Region Specific Code](Region Specific Code)
+Daysim can be customized for region specific modeling by creating a region specific DLL
+with methods that override default behavior.  See [Region Specific Code](Region Specific Code)
 for more information.
 
 ## Development Roadmap
