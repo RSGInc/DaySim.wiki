@@ -12,7 +12,7 @@ Continuous Integration System
  - [Adding a New Test](Adding a New Test)
  - [Test Server Setup](Test Server Setup)
  - [Committing to Daysim](Committing-to-Daysim)
- - [Easy-Regression-Tests](Easy-Regression-Tests)
+ - [Easy Regression Tests](Easy-Regression-Tests)
 
 Region Specific Code
   - [Region Specific Code](Region Specific Code)
