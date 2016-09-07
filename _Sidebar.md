@@ -14,10 +14,7 @@ Continuous Integration System
  - [Committing to Daysim](Committing-to-Daysim)
 
 Region Specific Code
-  - [Simplify Data Structures](Simplify Data Structures)
   - [Region Specific Code](Region Specific Code)
-  - [Speedup Daysim](Speedup Daysim)
-  - [Parking location choice model](Parking location choice model)
 
 Maintenance
   - [Maintenance](Maintenance)
