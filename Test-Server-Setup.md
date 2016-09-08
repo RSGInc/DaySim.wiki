@@ -3,7 +3,7 @@
 * install dotnet framework or better used by Daysim. Current is 4.6.1
 * install Microsoft Build Tools: https://www.microsoft.com/en-us/download/details.aspx?id=48159
 * install Anaconda Python 3.5+. The Jenkins configuration needs to reference the install location (i.e. C:\Anaconda3)
-* install Jenkins 2.6.x
+* install Jenkins 2.x.x
 * install git
 * install git-lfs (large file storage): https://git-lfs.github.com 
 
