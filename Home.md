@@ -35,10 +35,3 @@ for more information.
 
 ## Maintenance / Support Program
 RSG offers a Daysim [maintenance / support](Maintenance) program to ensure your regional implementation of Daysim stays current, works with new updates, and provides you with a fixed amount of technical support.
-
-## Development Roadmap
-Our current plan for significant DaySim software revisions consists of:
-
- - [Simplify Data Structures](Simplify Data Structures)
- - Speedup Daysim - [profile](https://github.com/RSGInc/DaySim/issues/33) and [distribute](https://github.com/RSGInc/DaySim/issues/6)
- - Parking location choice model as part of the [SFCTA Daysim model](https://github.com/mabcal/daysim-sfcta) development project
