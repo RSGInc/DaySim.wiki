@@ -10,10 +10,6 @@ RSG shall provide you with any updates or upgrades to Daysim or to documentation
 
 You acknowledge and agree that RSG has no obligation to provide Updates or Upgrades with features requested by you, and RSG has no obligation to take into account your opinions relating to the timing or content of Upgrades.  
 
-# Maintenance Services
-
-You agree to supply annually a working snapshot of your Daysim inputs for the Daysim test system.  You must grant RSG access to these Daysim inputs for RSG to perform its obligations under this Agreement.  Failure to provide requisite access shall be a breach of this Agreement by you and shall release RSG from any further obligations under this Agreement.
-
 # Technical Support
 
 RSG shall provide up to 20 hours annually of staff support under this Agreement.  Additional support shall be separately contracted on a time-and-materials basis.
