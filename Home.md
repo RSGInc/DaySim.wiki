@@ -33,5 +33,5 @@ Daysim can be customized for region specific modeling by creating a region speci
 with methods that override default behavior.  See [Region Specific Code](Region Specific Code)
 for more information.
 
-## Maintenance / Support Program
-RSG offers a Daysim [maintenance / support](Maintenance) program to ensure your regional implementation of Daysim stays current, works with new updates, and provides you with a fixed amount of technical support.
+## Maintenance & Support Program
+RSG offers a Daysim [maintenance & support](Maintenance) program to ensure your regional implementation of Daysim stays current, works with new updates, and provides you with a fixed amount of technical support.
