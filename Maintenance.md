@@ -12,7 +12,7 @@ You acknowledge and agree that RSG has no obligation to provide Updates or Upgra
 
 # Technical Support
 
-RSG shall provide up to 20 hours annually of appropriate staff support under this Agreement.  Additional support shall be separately contracted on a time-and-materials basis.
+RSG shall provide up to 20 hours annually of appropriate staff support under this Agreement.  Additional support hours can be added at regular RSG hourly rates.
 
 # Fee
 
