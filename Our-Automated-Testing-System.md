@@ -12,6 +12,7 @@ Daysim is under continuous integration, which means revisions to the software ar
   - The results of the test(s) are returned to Jenkins, and the job is reported as pass or fail.  The status of the job is used to set the [GitHub branch status](https://github.com/RSGInc/DaySim/branches) as well
   - If pass, Jenkins merges the revisions into master
   - If fail, Jenkins sets the branch status to fail and nothing is merged into master
+  - The results are pushed to the [DaySim slack channel](https://rsgdev.slack.com/messages/daysim) as well. 
 
 ## Test Types and Setup
 There are two types of tests supported by the system:
