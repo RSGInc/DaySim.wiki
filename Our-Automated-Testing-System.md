@@ -37,4 +37,4 @@ We plan to add the following regions at a later date:
   - Tampa
   - Copenhagen (Actum)
 
-The steps to add a new test are [here](Adding a New Test).
+The steps to add a new test are [here](Adding-a-New-Test).
