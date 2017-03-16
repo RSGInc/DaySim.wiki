@@ -22,15 +22,15 @@ The Daysim User's Guide contains information on the models, the software archite
 ## Continuous Integration System
 Daysim is under continuous integration, which means revisions to the software are automatically checked against a set of tests in order to ensure revisions are working correctly.  Our test system contains multiple regional Daysim models in order to get good test coverage.  More information on the test system is below.
 
- - [Our Automated Testing System] (Our Automated Testing System)
- - [Adding a New Test](Adding a New Test)
- - [Test Server Setup](Test Server Setup)
+ - [Our Automated Testing System] (Our-Automated-Testing-System)
+ - [Adding a New Test](Adding-a-New-Test)
+ - [Test Server Setup](Test-Server-Setup)
  - [Committing to Daysim](Committing-to-Daysim)
  - [Easy Regression Tests](Easy-Regression-Tests)
 
 ## Region Specific Code
 Daysim can be customized for region specific modeling by creating a region specific DLL
-with methods that override default behavior.  See [Region Specific Code](Region Specific Code)
+with methods that override default behavior.  See [Region Specific Code](Region-Specific-Code)
 for more information.
 
 ## Maintenance & Support Program
