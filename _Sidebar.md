@@ -1,6 +1,6 @@
 [Home](Home)
 
-User's Guide
+### User's Guide
   - [Input Data](docs/Daysim%20Data%20Files%20and%20Tools.docx)
   - [Developer's Guide](docs/DaySim%20Developer's%20Guide.docx)
   - [Standard Technical Documentation](docs/DaySim%20Standard%20Technical%20Documentation.docx)
@@ -8,15 +8,15 @@ User's Guide
   - [2.0 Users Guide](docs/Daysim2.0%20Users%20Guide.xlsx)
   - [1.8 Users Guide](docs/Daysim1.8%20Users%20Guide.xlsx)
 
-Continuous Integration System
+### Continuous Integration System
  - [Our Automated Testing System](Our-Automated-Testing-System)
  - [Adding a New Test](Adding-a-New-Test)
  - [Test Server Setup](Test-Server-Setup)
  - [Committing to Daysim](Committing-to-Daysim)
  - [Easy Regression Tests](Easy-Regression-Tests)
 
-Region Specific Code
+### Region Specific Code
   - [Region Specific Code](Region-Specific-Code)
 
-Maintenance & Support
+### Maintenance & Support
   - [Maintenance & support](Maintenance)
