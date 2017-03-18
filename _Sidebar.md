@@ -1,11 +1,11 @@
 [Home](Home)
 
 User's Guide
-  - [Developer's Guide](docs/DaySim-Developer's-Guide.docx)
-  - [Standard Technical Documentation](docs/DaySim-Standard-Technical-Documentation.docx)
-  - [2.1 Users Guide](docs/Daysim2.1-Users-Guide.xlsx)
-  - [2.0 Users Guide](docs/Daysim2.0-Users-Guide.xlsx)
-  - [1.8 Users Guide](docs/Daysim1.8-Users-Guide.xlsx)
+  - [Developer's Guide](docs/DaySim%20Developer's%20Guide.docx)
+  - [Standard Technical Documentation](docs/DaySim%20Standard%20Technical%20Documentation.docx)
+  - [2.1 Users Guide](docs/Daysim2.1%20Users%20Guide.xlsx)
+  - [2.0 Users Guide](docs/Daysim2.0%20Users%20Guide.xlsx)
+  - [1.8 Users Guide](docs/Daysim1.8%20Users%20Guide.xlsx)
 
 Continuous Integration System
  - [Our Automated Testing System](Our-Automated-Testing-System)
