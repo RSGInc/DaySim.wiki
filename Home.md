@@ -9,7 +9,7 @@ Daysim is a travel demand microsimulation software package that works in conjunc
   - Build + Rebuild Solution outputs DaySim_dist\DaySim.exe
   - Run via the command line: DaySim.exe -c configuration.xml
   - Check version: DaySim.exe --version 
-  - The Python project within the solution is used for the test system and can be ignored
+  - The Python project within the solution is used for the test system
 
 ## User's Guide
 The Daysim User's Guide contains information on the models, the software architecture, the input files, and the output files. 
