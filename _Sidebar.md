@@ -1,6 +1,7 @@
 [Home](Home)
 
 User's Guide
+  - [Input Data](docs/Daysim%20Data%20Files%20and%20Tools.docx)
   - [Developer's Guide](docs/DaySim%20Developer's%20Guide.docx)
   - [Standard Technical Documentation](docs/DaySim%20Standard%20Technical%20Documentation.docx)
   - [2.1 Users Guide](docs/Daysim2.1%20Users%20Guide.xlsx)
