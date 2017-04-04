@@ -6,7 +6,7 @@ Daysim is a travel demand microsimulation software package that works in conjunc
 
   - Build with Microsoft Visual Studio Express 2015 or later (C# 6+)
   - Open DaySim.sln solution
-  - Build + Rebuild Solution outputs DaySim_dist\DaySim.exe
+  - Build + Rebuild Solution outputs DaySim_dist\DaySim.exe.  Make sure to build solution configuration x64.
   - Run via the command line: DaySim.exe -c configuration.xml
   - Check version: DaySim.exe --version 
   - The Python project within the solution is used for the test system
