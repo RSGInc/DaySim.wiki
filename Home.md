@@ -19,7 +19,7 @@ The Daysim User's Guide contains information on the models, the software archite
   - [2.1 Users Guide](docs/Daysim2.1%20Users%20Guide.xlsx)
   - [2.0 Users Guide](docs/Daysim2.0%20Users%20Guide.xlsx)
   - [1.8 Users Guide](docs/Daysim1.8%20Users%20Guide.xlsx)
-  - [Distributed]
+  - [[Distributed]]
 
 ## Continuous Integration System
 Daysim is under continuous integration, which means revisions to the software are automatically checked against a set of tests in order to ensure revisions are working correctly.  Our test system contains multiple regional Daysim models in order to get good test coverage.  More information on the test system is below.
