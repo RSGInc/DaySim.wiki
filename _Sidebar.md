@@ -7,7 +7,7 @@
   - [2.1 Users Guide](docs/Daysim2.1%20Users%20Guide.xlsx)
   - [2.0 Users Guide](docs/Daysim2.0%20Users%20Guide.xlsx)
   - [1.8 Users Guide](docs/Daysim1.8%20Users%20Guide.xlsx)
-  - [[Distributed]]
+  - [[Distributed Setup|Distributed-Setup]]
 
 ### Continuous Integration System
  - [Our Automated Testing System](Our-Automated-Testing-System)
