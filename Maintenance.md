@@ -1,5 +1,5 @@
 ## Overview
-For the period of <StartDate> – <EndDate>, RSG will ensure the current published version of Daysim continues to run to completion with your supplied Daysim inputs and produces reasonable outputs as determined by RSG, in accordance with the following terms and conditions (the “Maintenance Services”). RSG will also provide technical support as described below.
+For the period of *StartDate* – *EndDate*, RSG will ensure the current published version of Daysim continues to run to completion with your supplied Daysim inputs and produces reasonable outputs as determined by RSG, in accordance with the following terms and conditions (the “Maintenance Services”). RSG will also provide technical support as described below.
 
 ## Maintenance Services
 You agree to supply a working snapshot of your Daysim inputs for the Daysim test system.  You must grant RSG access to these Daysim inputs for RSG to perform its obligations under this Agreement.  Failure to provide requisite access shall be a breach of this Agreement by you and shall release RSG from any further obligations under this Agreement.
