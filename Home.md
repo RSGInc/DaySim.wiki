@@ -22,8 +22,8 @@ The Daysim User's Guide contains information on the models, the software archite
   - [[Distributed Setup|Distributed-Setup]]
 
 ```
-The User's Guide is being rebuilt within this wiki.  Let us know if you are interested in 
-helping with this.  Thanks.
+The User's Guide is being rebuilt within this wiki.  Let us know if you are 
+interested in helping with this.  Thanks.
 ```
 
 ## Continuous Integration System
