@@ -3,7 +3,7 @@
   1. Create an [issue](https://github.com/RSGInc/DaySim/issues) describing the problem/issue/bug
   2. If you don't have write access to the repo, then first fork the repo and work in the fork.
   2. Commit all changes for the issue to a new branch, named something related to the problem/issue/bug, for example trip-mode-fix
-  3. When ready to add these into Daysim proper, commit the changes to the develop branch.  If working in a fork, then issue a pull request.
+  3. When ready to add these into Daysim proper, commit the changes to the develop branch.  If working in a fork, then issue a pull request for us to review.
   4. A commit to the develop branch automatically runs the [test system](Our%20Automated%20Testing%20System)
   5. If pass, then the test system merges develop into master. Close the issue if applicable. 
   6. If fail, then correct and re-commit to develop.
