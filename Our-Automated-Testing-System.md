@@ -32,9 +32,4 @@ The current Daysim models included in the test system are:
 
 Note that these repositories are private and therefore not accessible.
 
-We plan to add the following regions at a later date:
-  - Jacksonville
-  - Tampa
-  - Copenhagen (Actum)
-
 The steps to add a new test are [here](Adding-a-New-Test).
