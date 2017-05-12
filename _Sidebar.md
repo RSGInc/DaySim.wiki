@@ -8,7 +8,7 @@
   - [2.0 Users Guide](docs/Daysim2.0%20Users%20Guide.xlsx)
   - [1.8 Users Guide](docs/Daysim1.8%20Users%20Guide.xlsx)
   - [[Distributed Setup|Distributed-Setup]]
-  - [DaySim Continuous Integration Test System TRB Poster](docs/Daysim_CI_TRB_Poster.pdf)
+  - [CI Test System TRB Poster](docs/Daysim_CI_TRB_Poster.pdf)
 
 ### Continuous Integration System
  - [Our Automated Testing System](Our-Automated-Testing-System)
