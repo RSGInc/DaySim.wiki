@@ -20,6 +20,7 @@ The Daysim User's Guide contains information on the models, the software archite
   - [2.0 Users Guide](docs/Daysim2.0%20Users%20Guide.xlsx)
   - [1.8 Users Guide](docs/Daysim1.8%20Users%20Guide.xlsx)
   - [[Distributed Setup|Distributed-Setup]]
+  - [DaySim Continuous Integration Test System TRB Poster](docs/Daysim_CI_TRB_Poster.pdf)
 
 ```
 The User's Guide is being rebuilt within this wiki.  Let us know if you are 
