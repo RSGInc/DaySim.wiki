@@ -30,4 +30,6 @@ Go to the Jenkins install directory - `E:\Projects\DaySim\Jenkins_for_DaySim` - 
   - jenkins.exe start
   - jenkins.exe restart
 
+Or Start + Administrative Tools + Services and start Jenkins.exe
+
 Check that the server is running at [http://wrjmdlppw01.rsginc.com:8080/job/DaySim_all_regions](http://wrjmdlppw01.rsginc.com:8080/job/DaySim_all_regions)
