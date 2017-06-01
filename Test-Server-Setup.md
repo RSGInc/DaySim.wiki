@@ -6,6 +6,11 @@
 * git
 * git-lfs (large file storage)
 
+### Jenkins
+Jenkins is installed here: `E:\Projects\DaySim\Jenkins_for_DaySim` and is run as a Windows service under the `daysim_jenkins_user` account.
+
+Check that the server is running at [http://wrjmdlppw01.rsginc.com:8080/job/DaySim_all_regions](http://wrjmdlppw01.rsginc.com:8080/job/DaySim_all_regions)
+
 ###  Required plugins for Jenkins:
 * git
 * github
@@ -23,12 +28,3 @@ The Daysim test job is stored in Git along with the Daysim code.  It is a Python
 python Daysim.Tests\Daysim.Tests.external\compare_output_directories\regress_subfolders.py --regional_data_directory "e:\rd\psrc_days_test-git" 
 ```
 
-### Starting, Stopping, and Restarting Jenkins
-Go to the Jenkins install directory - `E:\Projects\DaySim\Jenkins_for_DaySim` - and run the appropriate command:
-  - jenkins.exe stop
-  - jenkins.exe start
-  - jenkins.exe restart
-
-Or Start + Administrative Tools + Services and start Jenkins.exe.  The service is attached to the `daysim_jenkins_user` user account and can only be started with the appropriate admin rights.
-
-Check that the server is running at [http://wrjmdlppw01.rsginc.com:8080/job/DaySim_all_regions](http://wrjmdlppw01.rsginc.com:8080/job/DaySim_all_regions)
