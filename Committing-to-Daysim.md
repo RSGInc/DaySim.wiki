@@ -13,4 +13,4 @@ Note that the master branch is write protected and can only be written to by the
 ## Updating the Regression Tests
 If you know that the change is correct, then you can update the expected test data. To do so:
   1. Go into the regression results folder and delete the existing regress_outputs and regress_working folders
-  2. They will be created when the regression is run again -- it will fail, but will still create the outputs and then will pass from then on
+  2. The files will be created when the regression is run again.  The test will fail the first time, but it will still create the outputs and then it will pass from then on.
