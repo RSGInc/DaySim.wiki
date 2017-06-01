@@ -16,7 +16,7 @@
 * github
 * msbuild
 * ShiningPanda (for Python)
-* SCM Sync Configuration Plugin (so that changes to the Jenkins job configuration can be checked into Git)
+* SCM Sync Configuration Plugin (so changes to the Jenkins job configuration are checked into Git)
 
 ### Git setup
 Git user `DaySim-Jenkins-user` has admin rights on the DaySim github repo.  This Git account is connected to the user account `daysim_jenkins_user` in the git configuration for Windows.
