@@ -1,7 +1,7 @@
 ### Setup
 * .Net framework used by Daysim
 * Microsoft Build Tools
-* Anaconda Python 3.5+. The Jenkins configuration needs to reference the install location (i.e. C:\Anaconda3)
+* Anaconda Python 3.5+. Jenkins needs to reference the install location (i.e. C:\Anaconda3)
 * Jenkins 2.x.x
 * git
 * git-lfs (large file storage)
