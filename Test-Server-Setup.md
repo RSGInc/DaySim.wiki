@@ -29,6 +29,6 @@ Go to the Jenkins install directory - `E:\Projects\DaySim\Jenkins_for_DaySim` - 
   - jenkins.exe start
   - jenkins.exe restart
 
-Or Start + Administrative Tools + Services and start Jenkins.exe.  The service is attached to the `daysim_jenkins_user` user account and can therefore only be started with the appropriate admin rights.
+Or Start + Administrative Tools + Services and start Jenkins.exe.  The service is attached to the `daysim_jenkins_user` user account and can only be started with the appropriate admin rights.
 
 Check that the server is running at [http://wrjmdlppw01.rsginc.com:8080/job/DaySim_all_regions](http://wrjmdlppw01.rsginc.com:8080/job/DaySim_all_regions)
