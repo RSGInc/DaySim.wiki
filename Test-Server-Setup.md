@@ -7,7 +7,9 @@
 * git-lfs (large file storage)
 
 ### Jenkins
-Jenkins is installed here: `E:\Projects\DaySim\Jenkins_for_DaySim` and is run as a Windows service under the `daysim_jenkins_user` account.
+Jenkins is installed here: `E:\Projects\DaySim\Jenkins_for_DaySim`.
+
+Jenkins is run as a Windows service under the `daysim_jenkins_user` account.
 
 Check that the server is running at [http://wrjmdlppw01.rsginc.com:8080/job/DaySim_all_regions](http://wrjmdlppw01.rsginc.com:8080/job/DaySim_all_regions)
 
