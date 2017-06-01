@@ -9,3 +9,8 @@
   6. If fail, then correct and re-commit to develop.
   
 Note that the master branch is write protected and can only be written to by the [DaySim-Jenkins-user](https://github.com/DaySim-Jenkins-user) by Jenkins after the tests pass.
+
+## Updating the Regression Tests Because the Results Should Change
+If you know that the change is correct, then you can update the regression. To do so:
+  1. Go into the regression results folder and delete the existing regress_outputs and regress_working folders
+  2. They will be created when the regression is run again -- it will fail, but will still create the outputs and then will pass from then on
