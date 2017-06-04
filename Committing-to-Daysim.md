@@ -11,7 +11,7 @@
 Note that the master branch is write protected and can only be written to by the [DaySim-Jenkins-user](https://github.com/DaySim-Jenkins-user) by Jenkins after the tests pass.
 
 ## Updating the Expected Regression Data
-If you know that the change is correct, then you can update the expected test data as follows:
+If you know that the change is correct, and that the tests need to be updated, then you can update the expected test data as follows:
   1. Run the test, which will fail, but will produce new output files.  The new output files are in the `regression_results_<date>` / `regress_outputs` and `regress_working` folders.
   2. Replace the `regress_outputs` and `regress_working` folders in the repo with these new files
   3. Re-run the test
