@@ -2,7 +2,7 @@
 * .Net framework used by Daysim
 * Microsoft Build Tools
 * Anaconda Python 3.5+. Jenkins needs to reference the install location (i.e. C:\Anaconda3)
-* R (on the system path) for running the DaySim summary scripts
+* RScript (on the system path) for running the DaySim summary scripts
 * Jenkins 2.x.x
 * git
 * git-lfs (large file storage)
