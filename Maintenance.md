@@ -21,4 +21,4 @@ RSG shall provide up to 20 hours of appropriate staff support under this Agreeme
 This Agreement is limited in scope to the Maintenance Services and Technical Support.  Additional work shall be separately contracted on a time-and-materials basis.
 
 ## Fee
-The Annual fee for the Maintenance Services is available through your RSG contact.   
+The Annual fee for this scope of work is available through your RSG contact.   
