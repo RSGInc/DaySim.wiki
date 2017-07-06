@@ -10,12 +10,12 @@ RSG shall provide you with any updates or upgrades to Daysim or to documentation
 
 You acknowledge and agree that RSG has no obligation to provide Updates or Upgrades with features requested by you, and RSG has no obligation to take into account your opinions relating to the timing or content of Upgrades.  
 
-*Deliverable:* RSG will ensure that the current published version of DaySim continues to run to completion with your DaySim inputs and produces reasonable outputs as determined by RSG.  Fixed fee, billed periodically.
+**Deliverable: RSG will ensure that the current published version of DaySim continues to run to completion with your DaySim inputs and produces reasonable outputs as determined by RSG.  Fixed fee, billed periodically.**
 
 ## Technical Support
 RSG shall provide up to 20 hours of appropriate staff support under this Agreement.  Additional support hours can be added at regular RSG hourly rates.
 
-*Deliverable:* RSG provide DaySim technical support as needed on a time and materials basis.
+**Deliverable: RSG provide DaySim technical support as needed on a time and materials basis.**
 
 ## Additional Work
 This Agreement is limited in scope to the Maintenance Services and Technical Support.  Additional work shall be separately contracted on a time-and-materials basis.
