@@ -21,7 +21,7 @@ The Daysim User's Guide contains information on the models, the software archite
   - [1.8 Users Guide](docs/Daysim1.8%20Users%20Guide.xlsx)
   - [Model Variable Descriptions](docs/Daysim_model_variable_descriptions.xlsx)
   - [Changes to handle AVs and paid ride share mode](docs/Documentation%20of%20DaySim%20changes%20to%20handle%20AVs%20and%20paid%20ride%20share%20mode.docx)
-  - [DaySim KNR and TNC to transit implementation](docs/DaySim%20kiss%20and%20ride%20implementation%20notes.docx)
+  - [KNR and TNC to transit implementation](docs/DaySim%20kiss%20and%20ride%20implementation%20notes.docx)
   - [[Distributed Setup|Distributed-Setup]]
   - [CI Test System TRB Poster](docs/Daysim_CI_TRB_Poster.pdf)
 
