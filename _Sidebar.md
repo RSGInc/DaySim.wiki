@@ -9,7 +9,7 @@
   - [1.8 Users Guide](docs/Daysim1.8%20Users%20Guide.xlsx)
   - [Model Variable Descriptions](docs/Daysim_model_variable_descriptions.xlsx)
   - [Changes to handle AVs and paid ride share mode](docs/Documentation%20of%20DaySim%20changes%20to%20handle%20AVs%20and%20paid%20ride%20share%20mode.docx)
-  - [DaySim kiss and ride implmentation](docs/DaySim%20kiss%20and%20ride%20implmentation%20notes.docx)
+  - [DaySim kiss and ride implementation](docs/DaySim%20kiss%20and%20ride%20implementation%20notes.docx)
   - [[Distributed Setup|Distributed-Setup]]
   - [CI Test System TRB Poster](docs/Daysim_CI_TRB_Poster.pdf)
 
