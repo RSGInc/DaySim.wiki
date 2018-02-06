@@ -13,7 +13,7 @@ Daysim is a travel demand microsimulation software package that works in conjunc
 
 ## User's Guide
 The Daysim User's Guide contains information on the models, the software architecture, the input files, and the output files.
-  - [Input Data](docs/Daysim%20Data%20Files%20and%20Tools.docx)
+  - [Input Data](docs/Daysim%20Input%20Data%20File%20Documentation.docx)
   - [Developer's Guide](docs/DaySim%20Developer's%20Guide.docx)
   - [Standard Technical Documentation](docs/DaySim%20Standard%20Technical%20Documentation.docx)
   - [2.1 Users Guide](docs/Daysim2.1%20Users%20Guide.xlsx)
