@@ -28,10 +28,10 @@ DAYSIM_SUMMARIES_OUTPUTS = $daysim_summaries_outputs  # "output"
 ### Clone the repository to the test server
   - Clone the repository to the Daysim test server [regression test folder](https://github.com/RSGInc/DaySim/wiki/Our%20Automated%20Testing%20System)
 
-### Run test system to confirm the new test works
-  - Run Jenkins to confirm your new test runs - both Daysim and the DaySim summaries
-  - Copy an existing region job, go to new job and use the "Copy existing job" option
-  - Add the new region job to the overall Daysim (all regions) job
+### Run test system to confirm the new test works - both Daysim and the DaySim summaries
+  - Open Jenkins
+  - Go to New Item and copy an existing region job with the "Copy existing job" option
+  - Add the new region job to the overall Daysim (all regions) job or the DaySim one region test job
   - Select Build Now from the menu on the left
   - Review the build log by selecting Console Output
   - If pass, your test is now part of the continuous integration system and will be run every time someone commits a change to Daysim!
