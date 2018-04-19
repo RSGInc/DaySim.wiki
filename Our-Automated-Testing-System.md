@@ -1,4 +1,4 @@
-Daysim is under continuous integration, which means revisions to the software are automatically checked against a set of tests in order to ensure revisions are working correctly. Our test system contains [multiple regional Daysim models](#regions-automatically-tested) in order to get good test coverage.  The test system is illustrated in our [TRB poster](docs/Daysim_CI_TRB_Poster.pdf).
+Daysim is under continuous integration, which means revisions to the software are automatically checked against a set of tests in order to ensure revisions are working correctly. Our test system contains multiple regional Daysim models in order to get good test coverage.  The test system is illustrated in our [TRB poster](docs/Daysim_CI_TRB_Poster.pdf).
 
 ## Overview
   - The open source [Jenkins](https://jenkins.io/) automation (test) server is running on wrjmdlppw01 at http://localhost:8080
@@ -22,6 +22,4 @@ There are two types of tests supported by the system:
 The test system supports an arbitrary number of test files, so you could have ‘configuration_shadow_pricing_regress.xml’ and ‘configuration_no_shadow_pricing_regress.xml’ and any additional variations are all run automatically.  Every DaySim configuration file should specify unique output, working, and estimation directories in order to compare outputs.  The names of the target directories for comparing results should be prepended with the basename of the configuration file, for example: configuration_workschool_regress_working.
 
 ## Regions Automatically Tested
-The region Daysim models included in the test system are listed in the Jenkins console.  The region test repositories are private and therefore not accessible.
-
-The steps to add a new test are [here](Adding-a-New-Test).
+The regional DaySim models included in the test system are listed in the Jenkins console.  The regional test repositories are private and therefore not accessible.
