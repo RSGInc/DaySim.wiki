@@ -22,14 +22,6 @@ There are two types of tests supported by the system:
 The test system supports an arbitrary number of test files, so you could have ‘configuration_shadow_pricing_regress.xml’ and ‘configuration_no_shadow_pricing_regress.xml’ and any additional variations are all run automatically.  Every DaySim configuration file should specify unique output, working, and estimation directories in order to compare outputs.  The names of the target directories for comparing results should be prepended with the basename of the configuration file, for example: configuration_workschool_regress_working.
 
 ## Regions Automatically Tested
-The current Daysim models included in the test system are:
-  - [Nashville](https://github.com/RSGInc/nashvilleabm)
-  - [PSRC](https://github.com/RSGInc/psrc_daysim_test)
-  - [SACOG](https://github.com/RSGInc/sacog_daysim_test)
-  - [DVRPC](https://github.com/RSGInc/dvrpc_daysim_test)
-  - [Chattanooga](https://github.com/RSGInc/chattanooga_daysim_test)
-  - [SFCTA](https://github.com/RSGInc/sfcta_daysim_test)
-
-Note that these repositories are private and therefore not accessible.
+The region Daysim models included in the test system are listed in the Jenkins console.  The region test repositories are private and therefore not accessible.
 
 The steps to add a new test are [here](Adding-a-New-Test).
