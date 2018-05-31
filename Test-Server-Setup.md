@@ -30,3 +30,5 @@ The Daysim test job is stored in Git along with the Daysim code.  It is the foll
 python Daysim.Tests\Daysim.Tests.external\compare_output_directories\regress_subfolders.py --regional_data_directory "e:\rd\psrc_days_test-git" 
 ```
 
+### Job Configuration
+All job configurations are backed up using thinBackup.  The jobs are saved in the [daysim_jenkins_jobs](https://github.com/RSGInc/daysim_jenkins_jobs) repository as well.  
