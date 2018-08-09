@@ -14,14 +14,12 @@ Daysim is a travel demand microsimulation software package that works in conjunc
 ## User's Guide
 The Daysim User's Guide contains information on the models, the software architecture, the input files, and the output files.
   - [Input Data](docs/Daysim%20Input%20Data%20File%20Documentation.docx)
-  - [Developer's Guide](docs/DaySim%20Developer's%20Guide.docx)
-  - [Standard Technical Documentation](docs/DaySim%20Standard%20Technical%20Documentation.docx)
-  - [2.1 Users Guide](docs/Daysim2.1%20Users%20Guide.xlsx)
-  - [2.0 Users Guide](docs/Daysim2.0%20Users%20Guide.xlsx)
-  - [1.8 Users Guide](docs/Daysim1.8%20Users%20Guide.xlsx)
-  - [Model Variable Descriptions](docs/Daysim%20model%20variable%20descriptions.xlsx)
   - [Changes to handle AVs and paid ride share mode](docs/Documentation%20of%20DaySim%20changes%20to%20handle%20AVs%20and%20paid%20ride%20share%20mode.docx)
   - [KNR and TNC to transit implementation](docs/DaySim%20kiss%20and%20ride%20implementation%20notes.docx)
+  - [Model Variable Descriptions](docs/Daysim%20model%20variable%20descriptions.xlsx)
+  - [2.1 Users Guide](docs/Daysim2.1%20Users%20Guide.xlsx) (circa 2016)
+  - [Developer's Guide](docs/DaySim%20Developer's%20Guide.docx) (circa 2015)
+  - [Standard Technical Documentation](docs/DaySim%20Standard%20Technical%20Documentation.docx) (circa 2015)
   - [[Distributed Setup|Distributed-Setup]]
   - [CI Test System TRB Poster](docs/Daysim_CI_TRB_Poster.pdf)
 
