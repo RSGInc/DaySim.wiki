@@ -10,6 +10,7 @@
   - [Model Variable Descriptions](docs/Daysim%20model%20variable%20descriptions.xlsx)
   - [Changes to handle AVs and paid ride share mode](docs/Documentation%20of%20DaySim%20changes%20to%20handle%20AVs%20and%20paid%20ride%20share%20mode.docx)
   - [KNR and TNC to transit implementation](docs/DaySim%20kiss%20and%20ride%20implementation%20notes.docx)
+  - [[Estimation Mode|Estimation-Mode]]
   - [[Distributed Setup|Distributed-Setup]]
   - [CI Test System TRB Poster](docs/Daysim_CI_TRB_Poster.pdf)
 
