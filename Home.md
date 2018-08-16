@@ -20,6 +20,7 @@ The Daysim User's Guide contains information on the models, the software archite
   - [2.1 Users Guide](docs/Daysim2.1%20Users%20Guide.xlsx) (circa 2016)
   - [Developer's Guide](docs/DaySim%20Developer's%20Guide.docx) (circa 2015)
   - [Standard Technical Documentation](docs/DaySim%20Standard%20Technical%20Documentation.docx) (circa 2015)
+  - [[Estimation Mode|Estimation-Mode]]
   - [[Distributed Setup|Distributed-Setup]]
   - [CI Test System TRB Poster](docs/Daysim_CI_TRB_Poster.pdf)
 
