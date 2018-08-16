@@ -1,4 +1,4 @@
-DaySim can be run in estimation mode to produce an ALOGIT control and data file for a DaySim sub-model.  In order to run estimation mode, a set of DaySim formatted survey files must be input.  The files must be exactly the format expected by DaySim, see [Input Data](https://github.com/RSGInc/DaySim/wiki/docs/Daysim%20Input%20Data%20File%20Documentation.docx).  Here are the key settings that need to be configured for estimation mode:
+DaySim can be run in estimation mode to produce an ALOGIT control and data file for estimating a DaySim sub-model.  In order to run estimation mode, a set of DaySim formatted survey files must be input.  The files must be exactly the format expected by DaySim, see [Input Data](https://github.com/RSGInc/DaySim/wiki/docs/Daysim%20Input%20Data%20File%20Documentation.docx).  Here are the key settings that need to be configured for estimation mode:
 
 ```
 
