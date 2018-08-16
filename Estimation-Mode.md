@@ -1,4 +1,4 @@
-DaySim can be run in estimation mode to produce an ALOGIT control and data file for estimating a DaySim sub-model.  In order to run estimation mode, a set of DaySim formatted survey files is input.  The files must be exactly the format expected by DaySim, see [Input Data](https://github.com/RSGInc/DaySim/wiki/docs/Daysim%20Input%20Data%20File%20Documentation.docx).  Here are the key settings that need to be configured for estimation mode:
+DaySim can be run in estimation mode to produce an ALOGIT control and data file for estimating a DaySim sub-model.  In order to run estimation mode, a set of DaySim formatted survey files is input.  The files must be exactly the format expected by DaySim, see [Input Data](https://github.com/RSGInc/DaySim/wiki/docs/Daysim%20Input%20Data%20File%20Documentation.docx).  In addition to the typical settings that are required for running DaySim, the following settings need to be configured for estimation mode:
 
 ```
 
@@ -36,13 +36,12 @@ RawTourDelimiter=32
 RawTripPath=.\sacog_tripx.dat
 RawTripDelimiter=32
 
-#run estimation mode for AutoOwnershipModel
+# run estimation mode for AutoOwnershipModel for example
 IsInEstimationMode=true
+AutoOwnershipModelCoefficients=coefficients\AutoOwnershipCoefficients_SACOG-v1.5.f12
+ShouldRunAutoOwnershipModel=true
 EstimationModel=AutoOwnershipModel
 ShouldOutputAlogitData=true
 OutputAlogitDataPath=AutoOwnershipModel.dat
 OutputAlogitControlPath=AutoOwnershipModel.alo
-AutoOwnershipModelCoefficients=coefficients\AutoOwnershipCoefficients_SACOG-v1.5.f12
-ShouldRunAutoOwnershipModel=true
-
 ```
