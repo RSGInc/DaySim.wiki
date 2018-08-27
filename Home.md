@@ -37,6 +37,7 @@ Daysim is under continuous integration, which means revisions to the software ar
  - [Test Server Setup](Test-Server-Setup)
  - [Committing to Daysim](Committing-to-Daysim)
  - [Easy Regression Tests](Easy-Regression-Tests)
+ - [CI Test System TRB Poster](docs/Daysim_CI_TRB_Poster.pdf)
 
 ## Region Specific Code
 Daysim can be customized for region specific modeling by creating a region specific DLL
