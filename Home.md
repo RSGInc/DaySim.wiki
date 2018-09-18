@@ -22,7 +22,6 @@ The Daysim User's Guide contains information on the models, the software archite
   - [Standard Technical Documentation](docs/DaySim%20Standard%20Technical%20Documentation.docx) (circa 2015)
   - [[Estimation Mode|Estimation-Mode]]
   - [[Distributed Setup|Distributed-Setup]]
-  - [CI Test System TRB Poster](docs/Daysim_CI_TRB_Poster.pdf)
 
 ## Continuous Integration System
 Daysim is under continuous integration, which means revisions to the software are automatically checked against a set of tests in order to ensure revisions are working correctly.  Our test system contains multiple regional Daysim models in order to get good test coverage.  More information on the test system is below.
