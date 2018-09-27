@@ -3,7 +3,7 @@
 Daysim is a travel demand microsimulation software package that works in conjunction with network modeling software packages to forecast a population’s response to changes in transport infrastructure and policy.  Daysim uses an integrated system of discrete choice models to simulate long term choices for each household, and the activity and travel choices for a 24 hour period for each household member. It uses 48 half-hour time periods across the day as the basic units of temporal resolution, and uses either individual parcels of land or block-sized microzones as the basic units of spatial resolution.  Daysim is licensed under an [open source](https://github.com/RSGInc/DaySim/blob/master/license.txt) license.
 
 ## Quick Start
-
+  - Clone this repository to your computer via the https://github.com/RSGInc/DaySim.git URL
   - Build with Microsoft Visual Studio Community 2017 or later
   - Open DaySim.sln solution
   - Build + Rebuild Solution outputs DaySim_dist\DaySim.exe and additional program resources.  Make sure to build solution configuration x64.
