@@ -1,5 +1,3 @@
-#Simplify Data Structures
-
 ## Need
 Daysim data structures, such as the tour classes, are overly complex, and are therefore difficult to manage across regions.  We need to simplify the data structures so they are easier to manage and adapt as Daysim evolves for new/existing purposes.
 
