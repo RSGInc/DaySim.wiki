@@ -15,7 +15,7 @@
   - [CI Test System TRB Poster](docs/Daysim_CI_TRB_Poster.pdf)
 
 ### Continuous Integration System
- - [Our Automated Testing System](Our-Automated-Testing-System)
+ - [Automated Testing System](Our-Automated-Testing-System)
  - [Adding a New Test](Adding-a-New-Test)
  - [Test Server Setup](Test-Server-Setup)
  - [Committing to Daysim](Committing-to-Daysim)
