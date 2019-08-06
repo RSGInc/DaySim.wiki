@@ -13,7 +13,7 @@ The steps to add a new test (i.e. region with tests) are below.
   - Commit all outputs from your run since these are used for testing - both outputs and working
 
 ### Add Test to DaySim
-  - Clone [DaySim](https://github.com/RSGInc/DaySim) and create a new test branch.
+  - Clone [DaySim](https://github.com/RSGInc/DaySim) and create a new test branch. Include the keyword `azure` in your branch name to trigger the test system.
   - Add your test to the [Azure YAML file](https://github.com/RSGInc/DaySim/blob/develop/azure-pipelines.yml). Be sure to give [Ben Stabler](https://github.com/bstabler) access to your test repository so that Azure can properly clone the test files.
 ```
 strategy:
