@@ -17,4 +17,4 @@ There are two types of tests supported by the system:
   - Modeling difference(s) - The main.R script generates reports on the outputs in order to review the differences compared to the target in terms of tour generation rates, trip lengths, mode shares, etc.  These reports are in Excel so comparison must be manually reviewed.
 
 ## Regions Automatically Tested
-The regional DaySim models included in the test system are listed in the Jenkins console.  The regional test repositories are private and therefore not accessible.
+The regional DaySim models included in the test system are listed in the [Azure console](https://dev.azure.com/ResourceSystemsGroup/DaySim).  The regional test repositories are private and therefore not accessible.
