@@ -15,7 +15,8 @@
   - [CI Test System TRB Poster](docs/Daysim_CI_TRB_Poster.pdf)
 
 ### Model Design
-  - Journal of Choice Modelling [paper](https://www.sciencedirect.com/science/article/pii/S1755534513700277) on SACSIM (the first implementation of DaySim for Sacramento)
+  - [SACSIM Journal of Choice Modelling paper](https://www.sciencedirect.com/science/article/pii/S1755534513700277) (
+ the first implementation of DaySim for Sacramento)
   - [Papers](Papers)
 
 ### Continuous Integration System
