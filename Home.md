@@ -12,7 +12,7 @@ Daysim is a travel demand microsimulation software package that works in conjunc
   - The Python project within the solution is used for the test system
 
 ## Model Design
-  - [SACSIM (the first implementation of DaySim for Sacramento CA) Journal of Choice Modelling paper](https://www.sciencedirect.com/science/article/pii/S1755534513700277)
+  - [SACSIM](https://www.sciencedirect.com/science/article/pii/S1755534513700277), the first implementation of DaySim for Sacramento CA, Journal of Choice Modelling paper
   - [Papers](papers)
 
 ## User's Guide
