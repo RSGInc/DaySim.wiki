@@ -14,6 +14,10 @@
   - [[Distributed Setup|Distributed-Setup]]
   - [CI Test System TRB Poster](docs/Daysim_CI_TRB_Poster.pdf)
 
+### Model Design
+  - Journal of Choice Modelling [paper](https://www.sciencedirect.com/science/article/pii/S1755534513700277) on SACSIM (the first implementation of DaySim for Sacramento)
+  - [Papers](Papers)
+
 ### Continuous Integration System
  - [Automated Testing System](Our-Automated-Testing-System)
  - [Adding a New Test](Adding-a-New-Test)
@@ -26,3 +30,4 @@
 
 ### Maintenance & Support
   - [Maintenance & Support](Maintenance)
+
