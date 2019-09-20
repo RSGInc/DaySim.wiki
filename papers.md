@@ -1,4 +1,4 @@
 ## Resources about bicycling from Copenhagen, Denmark
 Bowman lived and worked in Copenhagen, Denmark, for eleven months during 2013 and 2014, helping his Danish colleagues implement an activity-based model that uses the DaySim software and handles bicycling as a transport mode more effectively than prior Danish models.  
-    Good, Better, Best:  The City of Copenhagen's Bicycle Strategy 2011-2025       6.8MB pdf     3.8MB zip
-    [Copenhagen City of Cyclists:  Bicycle Account 2012](jlb/bicycle/BIcycle%20account%202012.pdf)
+  - Good, Better, Best:  The City of Copenhagen's Bicycle Strategy 2011-2025
+  - [Copenhagen City of Cyclists:  Bicycle Account 2012](jlb/bicycle/BIcycle%20account%202012.pdf)
