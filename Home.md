@@ -13,7 +13,7 @@ Daysim is a travel demand microsimulation software package that works in conjunc
 
 ## Model Design
   - [SACSIM](https://www.sciencedirect.com/science/article/pii/S1755534513700277), Journal of Choice Modelling
-  - [Papers](papers)
+  - Various [Papers](papers)
 
 ## User's Guide
 The Daysim User's Guide contains information on the models, the software architecture, the input files, and the output files.
