@@ -165,7 +165,7 @@
 ## DaySim Activity-Based Travel Simulator
 DaySim is software that simulates a day of activity and travel for each person in each household of a synthetic population distributed throughout a given geographical area.  It does this using an integrated set of econometric discrete choice models.  DaySim uses nine activity purposes, represents activity locations as land parcels or microzones, and schedules activity and travel to the minute.  DaySim works iteratively with any standard or custom software that is able to route the trips that DaySim generates between origins and destinations and provide back to DaySim matrices of travel times and costs.
    
-DaySim is currently available as open source software without a license fee through a consulting business model.  That is, if you engage one of the copyright holders (John L. Bowman, Mark A. Bradley or Resource Systems Group) for consulting services for its implementation, then you will be granted an open source license to the code.  The following materials provide information about DaySim.
+DaySim is currently available as open source software without a license fee through a consulting business model.  That is, if you engage one of the copyright holders for consulting services for its implementation, then you will be granted an open source license to the code.  The following materials provide information about DaySim.
 
 * [DaySim Overview](jlb/DaySim/DaySim%20Overview.pdf) (PDF)
 * [DaySim Implementations](jlb/DaySim/DaySim%20Implementations%20201503.pdf) (PDF)
@@ -174,6 +174,41 @@ DaySim is currently available as open source software without a license fee thro
   * [Standard (Person) Version Technical Documentation](jlb/DaySim/DaySim%20Standard%20Technical%20Documentation.pdf) (PDF)
   * [Tampa Bay Mode and Path Choice Model Documentation](jlb/DaySim/TechMemo_TampaABM_ModeChoice_14Oct14.pdf) (PDF)
   * [Nashville User's Guide](jlb/DaySim/Nashville%20Activity-Based%20Model%20User%20Guide%20DRAFT.docx) (Word)
+
+## The Original Sacramento DaySim Implementation
+DaySim was originally developed in Sacramento and then used for several years until it was upgraded to the current standard DaySim version.  The following documentation describes the original implementation and is provided here for reference purposes only.  Although the current DaySim software is based very heavily on the original version, these are historical documents and they differ in some cases from the current implementation.
+**SacSim** is a regional travel forecasting model system, developed in 2005 and implemented in 2006 for the Sacramento (California) Area Council of Governments (SACOG).  The system features an integrated econometric microsimulation of personal activities and travel (**DaySim**) with a highly disaggregate treatment of the purpose, time of day and location dimensions of the modeled outcomes.  Here are various technical documents produced during the original development and implementation of SacSim and DaySim.  They provide a very detailed description of the model system.  
+
+The following documents can be downloaded individually or as a **[single package](jlb/ProjectDocuments/SacSim/SacSim.zip)**.
+
+### Design and Planning Documents (PDFs)
+* [Preliminary design report](jlb/ProjectDocuments/SacSim/SACOG%20Model%20Design%20Report--DKS.pdf) (2002)
+* [Addendum](jlb/ProjectDocuments/SacSim/Addendum%20to%20the%20SACOG%20Model%20Design%20Report%20-%20draft%203.pdf) (2003)
+* [Technical memo 1—Model System Design](jlb/ProjectDocuments/SacSim/SACOG%20tech%20memo%201--Design.20060731.pdf) (early 2005) (The best design overview of the original DaySim.)
+* [Phase 2 Working Paper 2.1](jlb/ProjectDocuments/SacSim/SACOG%20DaySim%20Phase%202%20Working%20Paper%202.1.pdf) (June 2005)
+
+### Models (PDFs)
+* [Technical memo 2—Population Synthesizer](jlb/ProjectDocuments/SacSim/SACOG%20tech%20memo%202--Pop%20Synth.20060731.pdf)
+* [Technical memo 4—Mode Choice](jlb/ProjectDocuments/SacSim/SACOG%20tech%20memo%204--Mode%20Choice.20060802.pdf)
+* [Technical memo 5—Intermediate Stop Location](jlb/ProjectDocuments/SacSim/SACOG%20tech%20memo%205--Stop%20location.20060731.pdf)
+* [Technical memo 6—Day Pattern Activity Generation](jlb/ProjectDocuments/SacSim/SACOG%20tech%20memo%206--Day%20Pattern.20060731.pdf)
+* [Technical memo 7—Time of Day/Activity Scheduling](jlb/ProjectDocuments/SacSim/SACOG%20tech%20memo%207-%20TOD%20models.20060731.pdf)
+* [Technical memo 8—Usual and Tour Destination](jlb/ProjectDocuments/SacSim/SACOG%20tech%20memo%208--Usual%20and%20tour%20destination.20060731.pdf)
+* [Technical memo 9—Household Auto Availability](jlb/ProjectDocuments/SacSim/SACOG%20tech%20memo%209--Auto%20availability.20060914.pdf)
+* [Technical memo 11—Impedance and Accessibility Effects](jlb/ProjectDocuments/SacSim/SACOG%20tech%20memo%2011--Accessibility%20logsums.20060731.pdf)
+
+### DaySim Program (PDFs)
+* [Technical memo 3—Design of Model System Application Software](jlb/ProjectDocuments/SacSim/SACOG%20tech%20memo%203--Software%20Design.20060731.pdf)
+* [Technical memo 10—DaySim05 Documentation](jlb/ProjectDocuments/SacSim/SACOG%20tech%20memo%2010--DaySimManual.20060925.pdf)
+
+### SacSim (PDFs)
+* [Application of an Activity-Based Travel Model of the Sacramento Region (SacSim)](jlb/ProjectDocuments/SacSim/sacsim%20app%20doc%209-21-06.pdf) September 21, 2006 draft
+* [Sacramento Activity-Based Travel Simulation Model (SACSIM07): Model Reference Report](jlb/ProjectDocuments/SacSim/SACSIM07_Report_DRAFT_current.pdf) November 2008 review draft
+
+### Papers (PDFs)
+* Bowman, John L. and Mark A. Bradley (2005). [Disaggregate treatment of purpose, time of day and location in an activity-based regional travel forecasting model](jlb/papers/2005.Bowman_Bradley.Disaggr_treatment_of_purp_time_loc.pdf), European Transport Conference, October 2005, Strasbourg, France.
+* Bowman, John L., Mark A. Bradley and John Gibb (2006). [The Sacramento activity-based travel demand model:  estimation and validation results](jlb/papers/2006.Bowman_Bradley_Gibb.Sac_estimation_and_validation.pdf), European Transport Conference, September 2006, Strasbourg, France.
+* Bradley, Mark, John L. Bowman and Bruce Griesenbeck (2010). [SACSIM: An applied activity-based model system with fine-level spatial and temporal resolution](jlb/refereed/2010.Bradley_Bowman_Griesenbeck.SacSim.pdf), _Journal of Choice Modeling_ 3(1), pp. 5-31.  Also available at http://www.sciencedirect.com/science/journal/17555345/3/1
 
 ## Resources about Bicycling from Copenhagen, Denmark
 Bowman lived and worked in Copenhagen, Denmark, for eleven months during 2013 and 2014, helping his Danish colleagues implement an activity-based model that uses the DaySim software and handles bicycling as a transport mode more effectively than prior Danish models.
