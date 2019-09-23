@@ -1,3 +1,13 @@
+### Table of Contents
+
+* [Theses](#Theses)
+* [Refereed Publications](#Refereed-Publications)
+* [Other Publications and Working Papers](#Other-Publications-and-Working-Papers)
+* [Presentations](#Presentations)
+* [DaySim Activity-Based Travel Simulator](#DaySim-Activity-Based-Travel-Simulator)
+* [The Original Sacramento DaySim Implementation](#The-Original-Sacramento-DaySim-Implementation)
+* [Resources about Bicycling from Copenhagen, Denmark](#Resources-about-Bicycling-from-Copenhagen-Denmark)
+
 ## Theses
 *    Bowman, John L. (1998). **[The day activity schedule approach to travel demand analysis](jlb/theses/1998.Bowman.Thesis.pdf)** **[(Synopsis)](jlb/theses/1998.Bowman.Thesis_synopsis.pdf)**, Ph.D. Dissertation, Massachusetts Institute of Technology, Cambridge, Massachusetts, USA.  185 pages. 
 
