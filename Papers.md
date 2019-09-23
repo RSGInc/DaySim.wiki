@@ -115,14 +115,74 @@
 
      An examination of the theory underlying activity based travel forecasting models, and the classification of the differences among modeling approaches, provide a framework that is used to compare six important examples. 
 
+## Presentations
+
+* Guest lectures at the **Activity-Based Modelling Symposium**, Research Centre for Integrated Transport and Innovation, UNSW, Sydney, Australia, March 10, 2014.
+  * Bowman, John L. (2014).  [DaySim](jlb/presentations/20140310%20Sydney%20DaySim_v4.pdf). (PDF)
+  * Bowman, John L. (2014).  [Activity-Based Model Applications](jlb/presentations/20140310%20Sydney%20Applications_v2.pdf). (PDF)
+  * Bowman, John L. (2014).  [Population Synthesis Challenges](jlb/presentations/20140310%20Sydney%20PopSyn%20Challenges.pdf). (PDF)
+
+* Bowman, John L. , Mark A. Bradley, Joe Castiglione, Supin Yoder (2014).  **[Making advanced travel forecasting models affordable through model transferability](jlb/presentations/201401%20TRB%20Transferability.pdf)**, TRB 93rd Annual Meeting, Washington, D.C., January 12-16, 2014.
+
+* Bowman, John L. (2013).  **[Activity-Based Model Systems](jlb/presentations/20131122%20MIT%201.205%20final.pdf)**, MIT Advanced Demand Modeling Class Guest Lecture, November 22, 2013. 
+
+* Bowman, John L. (2013).  **[Activity-Based Models: What, Why and How](jlb/presentations/20130806%20Leeds%20ITS%20Final.pdf)**, Institute for Transport Studies, University of Leeds Guest Lecture, August 6, 2013.
+
+*    Bowman, John L. (2012). **Activity-Based Models 1993-2012: One Developer’s Perspective**, UC Berkeley Guest Lecture, September 14, 2012.
+
+     An updated history of Activity-based models.
+       * [Presentation Slides](jlb/presentations/20120914%20UC%20Berkeley_03.pdf) (PDF)
+       * [Presentation Script](jlb/presentations/20120914%20Berkeley%20script.pdf) (PDF)
+
+*    Bowman, John L. (2009). **Activity Model Development Experiences**, TMIP Webinar, June 18, 2009.
+ 
+     This presentation is for those who are considering a move to activity-based models.  It describes an activity-based model, starting from the familiar trip-based model framework.  Then it explains the basic development approaches, tasks and roles; mentions keys to success; and offers suggestions for proceeding. 
+       * [Presentation Slides](jlb/presentations/2009.Bowman.TMIP_Webinar.pdf) (PDF)
+       * [Presentation Script](jlb/presentations/2009.Bowman.TMIP_Webinar_script.pdf) (PDF)
+
+* Bowman, John L. (2009). **Activity-Based Models:  1994-2009**, presented at the MIT ITS Lab, Cambridge, Massachusetts, March 10, 2009.
+  * [Presentation Slides](jlb/presentations/2009.Bowman.AB_Models_1994-2009.pdf) (PDF)
+  * [Presentation Script](jlb/presentations/2009.Bowman.AB_Models_1994-2009_script) (PDF)
+
+*    Bowman, John L. (2008). **How is an Activity-Based Model Set Developed?** presented at the Chicago Metropolitan Agency for Planning Symposium on Developing and Implementing an Activity-Based Travel Demand Model, August 27, 2008. 
+
+     A pre-cursor of the TMIP webinar on activity model development (see above). 
+       * [Presentation Slides](jlb/presentations/2008.Bowman.How_AB_model_developed.pdf) (PDF)
+       * [Presentation Script](jlb/presentations/2008.Bowman.How_AB_model_developed_script) (PDF)
+
+*    Bowman, John L. (2008).  **The Day Activity Schedule Approach of Bowman, Ben-Akiva and Bradley:  1994-2008**, presented at the Transportation Research Board Innovations in Travel Modeling Conference, June 22-24, 2008.
+ 
+     Traces the development of the day activity schedule approach from its birth at MIT in 1994 through its real-world implementations as of 2008.  Includes slides from early presentations.  Emphasizes the original concepts and findings, as well as enhancements that have occurred since then. 
+       * [Presentation Slides](jlb/presentations/2008.Bowman.DAS_approach_1994-2008.pdf) (PDF)
+       * [Presentation Script](jlb/presentations/2008.Bowman.DAS_approach_1994-2008_script.pdf) (PDF)
+
+*    Bowman, John L. (2008). **From Theory To Practice:  What can we learn from our U.S. experience?** presented at the Transportation Research Board Annual Meeting Task Force on Moving Activity-based Approaches into Practice, January 13, 2008.
+ 
+     A retrospective examination of the activity-based model development projects sponsored by regional planning agencies in the United States.  The presentation takes a project by project look at the innovations that occurred, then considers why some projects were more successful than others.
+       * [Presentation Slides](jlb/presentations/2008.Bowman.From_theory_to_practice.pdf) (PDF)
+       * [Presentation Script](jlb/presentations/2008.Bowman.From_theory_to_practice_script.pdf) (PDF)
+
+## DaySim Activity-Based Travel Simulator
+DaySim is software that simulates a day of activity and travel for each person in each household of a synthetic population distributed throughout a given geographical area.  It does this using an integrated set of econometric discrete choice models.  DaySim uses nine activity purposes, represents activity locations as land parcels or microzones, and schedules activity and travel to the minute.  DaySim works iteratively with any standard or custom software that is able to route the trips that DaySim generates between origins and destinations and provide back to DaySim matrices of travel times and costs.
+   
+DaySim is currently available as open source software without a license fee through a consulting business model.  That is, if you engage one of the copyright holders (John L. Bowman, Mark A. Bradley or Resource Systems Group) for consulting services for its implementation, then you will be granted an open source license to the code.  The following materials provide information about DaySim.
+
+* [DaySim Overview](jlb/DaySim/DaySim%20Overview.pdf) (PDF)
+* [DaySim Implementations](jlb/DaySim/DaySim%20Implementations%20201503.pdf) (PDF)
+* [DaySim Features and Version Comparison](jlb/DaySim/DaySim%20Features%20Comparison%20201503.pdf) (PDF)
+* DaySim Technical Documentation Examples:
+  * [Standard (Person) Version Technical Documentation](jlb/DaySim/DaySim%20Standard%20Technical%20Documentation.pdf) (PDF)
+  * [Tampa Bay Mode and Path Choice Model Documentation](jlb/DaySim/TechMemo_TampaABM_ModeChoice_14Oct14.pdf) (PDF)
+  * [Nashville User's Guide](jlb/DaySim/Nashville%20Activity-Based%20Model%20User%20Guide%20DRAFT.docx) (Word)
+
 ## Resources about Bicycling from Copenhagen, Denmark
 Bowman lived and worked in Copenhagen, Denmark, for eleven months during 2013 and 2014, helping his Danish colleagues implement an activity-based model that uses the DaySim software and handles bicycling as a transport mode more effectively than prior Danish models.
 ### English Language Danish Publications:  
-  - [Good, Better, Best:  The City of Copenhagen's Bicycle Strategy 2011-2025](jlb/bicycle/GoodBetterBest_CopenhagenBicycleStrategy_2011-2025.pdf)
-  - [Copenhagen City of Cyclists:  Bicycle Account 2012](jlb/bicycle/BIcycle%20account%202012.pdf)
-  - [Eco-Metropolis:  Our Vision for Copenhagen 2015](jlb/bicycle/Copenhaguen%202015%20EcoMetropolis.pdf)
-  - [Collection of Cycle Concepts 2012](jlb/bicycle/collectionofcycleconcepts2012.pdf)
+  - [Good, Better, Best:  The City of Copenhagen's Bicycle Strategy 2011-2025](jlb/bicycle/GoodBetterBest_CopenhagenBicycleStrategy_2011-2025.pdf) (PDF)
+  - [Copenhagen City of Cyclists:  Bicycle Account 2012](jlb/bicycle/BIcycle%20account%202012.pdf) (PDF)
+  - [Eco-Metropolis:  Our Vision for Copenhagen 2015](jlb/bicycle/Copenhaguen%202015%20EcoMetropolis.pdf) (PDF)
+  - [Collection of Cycle Concepts 2012](jlb/bicycle/collectionofcycleconcepts2012.pdf) (PDF)
 ### Materials by John Bowman:
-  - [Cycling in Copenhagen](jlb/bicycle/Cycling%20in%20Copenhagen.pdf)
-  - [Lessons from Copenhagen](jlb/bicycle/201312%20Lessons%20from%20Copenhagen%20v2.pdf)
-  - [Incorporating Bicycling into Activity-based Regional Travel Forecasting Models in Denmark: Identified Needs and Proposed Solutions (Report)](jlb/papers/Bicycle%20Modeling%20v3%20Letter.pdf)
+  - [Cycling in Copenhagen](jlb/bicycle/Cycling%20in%20Copenhagen.pdf) (PDF)
+  - [Lessons from Copenhagen](jlb/bicycle/201312%20Lessons%20from%20Copenhagen%20v2.pdf) (PDF)
+  - [Incorporating Bicycling into Activity-based Regional Travel Forecasting Models in Denmark: Identified Needs and Proposed Solutions (Report)](jlb/papers/Bicycle%20Modeling%20v3%20Letter.pdf) (PDF)
