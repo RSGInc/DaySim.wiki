@@ -42,76 +42,76 @@
      Proposes a comprehensive travel demand modeling framework to identify and model the urban development decisions of firms and developers and the mobility, activity and travel decisions of individuals and households.
 
 ## Other Publications and Working Papers
-*    Bowman, John L. (2014).  [Incorporating Bicycling into Activity-based Regional Travel Forecasting Models in Denmark: Identified Needs and Proposed Solutions](jlb/papers/Bicycle Modeling%20v3%20Letter.pdf), Report prepared for Danish Road Directorate (Vejdirektoratet).
+*    Bowman, John L. (2014).  **[Incorporating Bicycling into Activity-based Regional Travel Forecasting Models in Denmark: Identified Needs and Proposed Solutions](jlb/papers/Bicycle%20Modeling%20v3%20Letter.pdf)**, Report prepared for Danish Road Directorate (Vejdirektoratet).
 
-* Bowman, John L. Mark Bradley and Joe Castiglione (2013).  [Making advanced travel forecasting models affordable through model transferability](jlb/papers/STEP%20Transferability%20Final%20Report%20Draft7.pdf), FHWA Report.
+* Bowman, John L. Mark Bradley and Joe Castiglione (2013).  **[Making advanced travel forecasting models affordable through model transferability](jlb/papers/STEP%20Transferability%20Final%20Report%20Draft7.pdf)**, FHWA Report.
   * [Estimation Results](jlb/papers/STEP%20transferability%20-%20Model%20estimation%20results.zip) (zipped .xlsx)
   * [Metadata](jlb/papers/metadata1.zip) (zipped .csv)
-  * [Presentation Slides](jlb/papers/201401%20TRB%20Transferability.pdf) (PDF)
+  * [Presentation Slides](jlb/presentations/201401%20TRB%20Transferability.pdf) (PDF)
 
-*    Castiglione, Joe, Brian Grady, John L. Bowman, Mark Bradley and Stephen Lawe (2010).  [Building an Integrated Activity-Based and Dynamic Network Assignment Model](jlb/papers/), Submitted for presentation at the 3rd Transportation Research Board Conference on Innovations in Travel Modeling, May 9-12, 2010, Tempe, Arizona, USA.
+*    Castiglione, Joe, Brian Grady, John L. Bowman, Mark Bradley and Stephen Lawe (2010).  **[Building an Integrated Activity-Based and Dynamic Network Assignment Model](jlb/papers/2010.Castiglione_et_al.Integrated_Activity-Based_and_DTA.pdf)**, Submitted for presentation at the 3rd Transportation Research Board Conference on Innovations in Travel Modeling, May 9-12, 2010, Tempe, Arizona, USA.
 
-*    Bowman, John L. (2009).  [Historical Development of Activity Based Model Theory and Practice, Traffic Engineering and Control](jlb/papers/), Vol. 50 No. 2: 59-62 (part 1), Vol. 50 No. 7: 314-318 (part 2).
+*    Bowman, John L. (2009).  **[Historical Development of Activity Based Model Theory and Practice, Traffic Engineering and Control](jlb/papers/2009.Bowman.Historical_dev_of_AB_model_theory_and_practice.pdf)**, Vol. 50 No. 2: 59-62 (part 1), Vol. 50 No. 7: 314-318 (part 2).
 
-*    Bradley, Mark, John L. Bowman and Bruce Griesenbeck (2009). [Activity-Based model for a medium sized city:  Sacramento](jlb/papers/), Traffic Engineering and Control, Vol. 50 No. 2: 73-79.
+*    Bradley, Mark, John L. Bowman and Bruce Griesenbeck (2009). **[Activity-Based model for a medium sized city:  Sacramento](jlb/papers/2009.Bradley_Bowman_Griesenbeck.Sacramento_TEC.pdf)**, Traffic Engineering and Control, Vol. 50 No. 2: 73-79.
 
-*    Bowman, John L. (2009).  [Population Synthesizers, Traffic Engineering and Control](jlb/papers/), Vol. 49 No. 9: 342. 
+*    Bowman, John L. (2009).  **[Population Synthesizers, Traffic Engineering and Control](jlb/papers/2009.Bowman.Population_synthesizers.pdf)**, Vol. 49 No. 9: 342. 
 
      A brief note explaining population synthesizers.
 
-* Bowman, John L. and Mark A. Bradley (2008). [Activity-Based Models: Approaches used to achieve integration among trips and tours throughout the day](jlb/papers/), presented at the 2008 European Transport Conference, Leeuwenhorst, The Netherlands, October, 2008.
-  * [Presentation Slides] (PDF)
-  * [Presentation Script] (PDF)
+* Bowman, John L. and Mark A. Bradley (2008). **[Activity-Based Models: Approaches used to achieve integration among trips and tours throughout the day](jlb/papers/2008.Bowman_Bradley.Approaches_to_integration_ETC.pdf)**, presented at the 2008 European Transport Conference, Leeuwenhorst, The Netherlands, October, 2008.
+  * [Presentation Slides](jlb/papers/2008.Bowman_Bradley.Approaches_to_integration_ETC_presentation.pdf) (PDF)
+  * [Presentation Script](jlb/papers/2008.Bowman_Bradley.Approaches_to_integration_ETC_script.pdf) (PDF)
  
      Compares various integration techniques used by four activity-based models that have been used for travel forecasting in the US, providing conceptual understanding and reasoned discussion of their strengths and weaknesses.
 
-*    Bradley, Mark.A., John L. Bowman and Bruce Griesenbeck (2007). [Development and application of the SACSIM activity-based model system](jlb/papers/), presented at the 11th World Conference on Transport Research, Berkeley, California, USA, June, 2007.
+*    Bradley, Mark.A., John L. Bowman and Bruce Griesenbeck (2007). **[Development and application of the SACSIM activity-based model system](jlb/papers/2007.Bradley_Bowman_Griesenbeck.Dev_and_appl_of_SacSim.pdf)**, presented at the 11th World Conference on Transport Research, Berkeley, California, USA, June, 2007.
 
      A condensed version of the 2005 and 2006 ETC papers, with an additional section on application issues.
 
-*    Bowman, John L., Mark A. Bradley and John Gibb (2006). [The Sacramento Activity-Based Travel Demand Model:  Estimation And Validation Results](jlb/papers/), presented at the European Transport Conference, September 18-20, 2006, Strasbourg, France.
+*    Bowman, John L., Mark A. Bradley and John Gibb (2006). **[The Sacramento Activity-Based Travel Demand Model:  Estimation And Validation Results](jlb/papers/2006.Bowman_Bradley_Gibb.Sac_estimation_and_validation.pdf)**, presented at the European Transport Conference, September 18-20, 2006, Strasbourg, France.
 
      A sequel to the 2005 ETC SACOG paper, this paper focuses on several aspects of the model system, including the time-of-day models, equilibration of demand and assignment, base year calibration, and sensitivity tests.
 
-*    Bowman, John L. and Mark A. Bradley (2006). [Upward Integration of Hierarchical Activity-based Models](jlb/papers/), working paper.
+*    Bowman, John L. and Mark A. Bradley (2006). **[Upward Integration of Hierarchical Activity-based Models](jlb/papers/2006.Bowman_Bradley.Upward_integration.pdf)**, working paper.
 
      Discusses the importance and difficulty of achieving upward vertical integration in activity based models, and a few techniques used by Bowman and Bradley to achieve it. 
 
-*    Bowman, J.L. and G. Rousseau (2006). [Validation of the Atlanta (ARC) Population Synthesizer (PopSyn)](jlb/papers/), white paper presented at the TRB Conference on Innovations in Travel Modeling, May 21-23, 2006, Austin, Texas.
+*    Bowman, J.L. and G. Rousseau (2006). **[Validation of the Atlanta (ARC) Population Synthesizer (PopSyn)](jlb/papers/2006.Bowman_Rousseau.Validation_of_ARC_PopSyn.pdf)**, white paper presented at the TRB Conference on Innovations in Travel Modeling, May 21-23, 2006, Austin, Texas.
 
      Presents the results of initial base year and backcast validation of the ARC Population Synthesizer (PopSyn).  
 
-*    Bradley, Mark A. and John L. Bowman (2006). [A Summary of Design Features of Activity-Based Microsimulation Models for U.S. MPOs](jlb/papers/), white paper presented at the TRB Conference on Innovations in Travel Demand Modeling, May 21-23, 2006, Austin, Texas.
+*    Bradley, Mark A. and John L. Bowman (2006). **[A Summary of Design Features of Activity-Based Microsimulation Models for U.S. MPOs](jlb/papers/2006.Bradley_Bowman.Features_of_AB_models_US_MPOs.pdf)**, white paper presented at the TRB Conference on Innovations in Travel Demand Modeling, May 21-23, 2006, Austin, Texas.
 
      This short paper provides a concise summary of important design features of various activity-based model systems that had been implemented or  recently designed as of May, 2006, for planning agencies in the U.S. The models described are those for Portland, San Francisco, New York, Columbus, Atlanta, Sacramento, Bay Area, and Denver.
 
-*    Bowman, John L. and Mark A. Bradley (2005). [Disaggregate treatment of purpose, time of day and location in an activity-based regional travel forecasting model](jlb/papers/), European Transport Conference, October 2005, Strasbourg, France.
+*    Bowman, John L. and Mark A. Bradley (2005). **[Disaggregate treatment of purpose, time of day and location in an activity-based regional travel forecasting model](jlb/papers/2005.Bowman_Bradley.Disaggr_treatment_of_purp_time_loc.pdf)**, European Transport Conference, October 2005, Strasbourg, France.
 
      Presents model system design, data, and partial estimation results of the activity based regional travel forecasting model system for the Sacramento (California) Area Council of Governments (SACOG), as it stood while under development in September, 2005.  Emphasis is placed on the techniques employed for effectively disaggregating the treatment of purpose, time and space.
 
-*    Bowman, John L. (2004). [A comparison of population synthesizers used in microsimulation models of activity and travel demand](jlb/papers/), working paper.
+*    Bowman, John L. (2004). **[A comparison of population synthesizers used in microsimulation models of activity and travel demand](jlb/papers/2004.Bowman.Comparison_of_PopSyns.pdf)**, working paper.
 
      Microsimulation models that forecast the activities and travel of urban populations create synthetic populations and then use them to simulate the behavior of the households and persons in that synthetic population.  The features of eight population synthesizers are compared, and suggestions are made for incorporating the best features into future population synthesizers.
 
-*    Vovsha, Peter, Mark A. Bradley and John L. Bowman (2004). [Activity-based travel forecasting models in the United States:  Progress since 1995 and Prospects for the Future](jlb/papers/), presentation at the EIRASS Conference on Progress in Activity-Based Analysis, May 28-31, 2004, Vaeshartelt Castle, Maastricht, The Netherlands.
+*    Vovsha, Peter, Mark A. Bradley and John L. Bowman (2004). **[Activity-based travel forecasting models in the United States:  Progress since 1995 and Prospects for the Future](jlb/papers/2004.Vovsha_Bradley_Bowman.Progress_since_1995.pdf)**, presentation at the EIRASS Conference on Progress in Activity-Based Analysis, May 28-31, 2004, Vaeshartelt Castle, Maastricht, The Netherlands.
 
      Describes activity-based travel forecasting model systems implemented or under development in Portland, San Francisco, New York, Columbus and Atlanta, explaining attempts to incorporate behavioral realism, discussing issues that interfere with their acceptance in practice, and suggesting a research agenda relevant to implementation of practical activity-based models.
 
-*    Bowman, John L. (2003). [Logit kernel (or mixed logit) models for large multidimensional choice problems:  identification and estimation](jlb/papers/), presented at the European Transport Conference, October 3-5, 2005, Strasbourg, France, 2005, and at Transportation Research Board Annual Meeting, Washington, D.C., January, 2004.
+*    Bowman, John L. (2003). **[Logit kernel (or mixed logit) models for large multidimensional choice problems:  identification and estimation](jlb/papers/2003.Bowman.Logit_kernel.pdf)**, presented at the European Transport Conference, October 3-5, 2005, Strasbourg, France, 2005, and at Transportation Research Board Annual Meeting, Washington, D.C., January, 2004.
 
      Presents an identification rule and insights for estimation of the class of error component logit kernel models.  These are logit kernel (or mixed logit) models involving heteroscedasticity and subsets of alternatives with shared unobserved attributes.  A case study demonstrates the specification, identification and estimation of the type of model for which EC is useful—one with large choice set and a choice outcome consisting of two or more variables considered simultaneously.
 
-*    Bowman, John L., Dinesh Gopinath and Moshe Ben-Akiva (2002). [Estimating the probability distribution of a travel demand forecast](jlb/papers/), working paper.
+*    Bowman, John L., Dinesh Gopinath and Moshe Ben-Akiva (2002). **[Estimating the probability distribution of a travel demand forecast](jlb/papers/2002.Bowman_Gopinath_Ben-Akiva.Est_prob_distrib_of_forecast.pdf)**, working paper.
 
      Presents a practical method for estimating the probability distribution of a travel demand forecast.  Given a forecast of any variable of interest, such as revenue or ridership, the approach identifies independent sources of uncertainty, estimates a probability distribution of each source, estimates the sensitivity of the variable to each source, and then combines the effects.  A case study is presented in which the probability distribution of a revenue forecast is developed for a new transit system.
 
-*    Bradley, Mark A. , John L. Bowman and T. Keith Lawton (1999). [A Comparison of Sample Enumeration and Stochastic Microsimulation for Application of Tour-Based and Activity-Based Travel Demand Models](jlb/papers/), European Transport Conference, September 1999, Cambridge, UK.
+*    Bradley, Mark A. , John L. Bowman and T. Keith Lawton (1999). **[A Comparison of Sample Enumeration and Stochastic Microsimulation for Application of Tour-Based and Activity-Based Travel Demand Models](jlb/papers/1999.Bradley_Bowman_Lawton.Compare_sample_enum_and_microsim.pdf)**, European Transport Conference, September 1999, Cambridge, UK.
 
-*    Bowman, John L., and Moshe E. Ben-Akiva (1999). [Incorporating Activity Utility, At-home Activities and Lifestyle in an Activity-based Travel Demand Model](jlb/papers/), working paper.
+*    Bowman, John L., and Moshe E. Ben-Akiva (1999). **[Incorporating Activity Utility, At-home Activities and Lifestyle in an Activity-based Travel Demand Model](jlb/papers/1999.Bowman_Ben-Akiva.Lifestyle_in_AB_model.pdf)**, working paper.
 
      A shortened version of Bowman's Ph.D. dissertation (see above).
 
-*    Bowman, John L., and Moshe E. Ben-Akiva (1997). [Activity based travel forecasting](jlb/papers/), in Activity-Based Travel Forecasting Conference, June 2-5, 1996:  Summary, Recommendations and Compendium of Papers, New Orleans, Louisiana. USDOT report #DOT-T-97-17, 32 pages. 
+*    Bowman, John L., and Moshe E. Ben-Akiva (1997). **[Activity based travel forecasting](jlb/papers/1997.Bowman_Ben-Akiva.AB_Travel_Forecasting.pdf)**, in Activity-Based Travel Forecasting Conference, June 2-5, 1996:  Summary, Recommendations and Compendium of Papers, New Orleans, Louisiana. USDOT report #DOT-T-97-17, 32 pages. 
 
      An examination of the theory underlying activity based travel forecasting models, and the classification of the differences among modeling approaches, provide a framework that is used to compare six important examples. 
 
