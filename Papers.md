@@ -152,13 +152,13 @@
 
 * Bowman, John L. (2009). **Activity-Based Models:  1994-2009**, presented at the MIT ITS Lab, Cambridge, Massachusetts, March 10, 2009.
   * [Presentation Slides](jlb/presentations/2009.Bowman.AB_Models_1994-2009.pdf) (PDF)
-  * [Presentation Script](jlb/presentations/2009.Bowman.AB_Models_1994-2009_script) (PDF)
+  * [Presentation Script](jlb/presentations/2009.Bowman.AB_Models_1994-2009_script.pdf) (PDF)
 
 *    Bowman, John L. (2008). **How is an Activity-Based Model Set Developed?** presented at the Chicago Metropolitan Agency for Planning Symposium on Developing and Implementing an Activity-Based Travel Demand Model, August 27, 2008. 
 
      A pre-cursor of the TMIP webinar on activity model development (see above). 
        * [Presentation Slides](jlb/presentations/2008.Bowman.How_AB_model_developed.pdf) (PDF)
-       * [Presentation Script](jlb/presentations/2008.Bowman.How_AB_model_developed_script) (PDF)
+       * [Presentation Script](jlb/presentations/2008.Bowman.How_AB_model_developed_script.pdf) (PDF)
 
 *    Bowman, John L. (2008).  **The Day Activity Schedule Approach of Bowman, Ben-Akiva and Bradley:  1994-2008**, presented at the Transportation Research Board Innovations in Travel Modeling Conference, June 22-24, 2008.
  
