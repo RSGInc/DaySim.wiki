@@ -13,7 +13,7 @@
 
      Further develops the activity schedule model (see 1995 Thesis), emphasizing (a) the influence of activity accessibility on activity participation, at-home vs on-tour decisions, trip chaining and inter-tour trade-offs, and (b) the influence of lifestyle on activity and activity pattern utility.  Includes an empirical implementation of the model system for Portland, Oregon.
 
-*    Bowman, John. L. (1995). **[Activity based travel demand model system with daily activity schedules](jlb/theses/1995.Bowman.Thesis)**, Master of Science Thesis in Transportation, Massachusetts Institute of Technology, 92 pages. 
+*    Bowman, John. L. (1995). **[Activity based travel demand model system with daily activity schedules](jlb/theses/1995.Bowman.Thesis.pdf)**, Master of Science Thesis in Transportation, Massachusetts Institute of Technology, 92 pages. 
 
      Presents an integrated activity based discrete choice model system of an individual's daily activity and travel schedule, intended for use in forecasting urban passenger travel demand.  The system is demonstrated using data from the Boston metropolitan area. 
 
