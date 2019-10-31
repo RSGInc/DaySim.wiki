@@ -8,8 +8,7 @@ Daysim is under continuous integration, which means revisions to the software ar
   - Each job runs a [Python program](https://github.com/RSGInc/DaySim/blob/develop/DaySim.Tests/DaySim.Tests.external/compare_output_directories/compare_output_directories.py) that compares the build results to the expected target data specified in each region's test repository.
   - Each job also runs an [R program](https://github.com/RSGInc/DaySim/blob/develop/DaySim.Tests/DaySim.Tests.external/DaySimSummaries_regress/main.R) that generates a comprehensive set of Excel reports which are then stored on the test server. Both the Excel reports and the build results persist on the server until overwritten by the next build.
   - The results of the test(s) are returned to Github's Azure plugin, and the job is reported as pass or fail.  The status of the job is used to set the [GitHub branch status](https://github.com/RSGInc/DaySim/branches) as well.
-  - TODO: the develop branch can only be merged to master if all test jobs pass
-  - TODO: The results are pushed to the [DaySim slack channel](https://rsgdev.slack.com/messages/daysim) as well. 
+  - The develop branch can only be merged to master if all test jobs pass
 
 ## Test Types and Setup
 There are two types of tests supported by the system:
