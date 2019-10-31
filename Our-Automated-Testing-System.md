@@ -1,7 +1,7 @@
 Daysim is under continuous integration, which means revisions to the software are automatically checked against a set of test regions to ensure comprehensive coverage and that revisions are working correctly. Our test system was migrated from [Jenkins](https://jenkins.io/) to [Azure Pipelines](https://azure.microsoft.com/en-us/services/devops/pipelines/) in August, 2019.
 
 ## Overview
-  - RSG's wrjmdlppw03 test server contains multiple Azure build agents, each configured to build, run, and test the DaySim .Net application.
+  - RSG's test server contains multiple Azure build agents, each configured to build, run, and test the DaySim .Net application.
   - Changes to DaySim's [develop branch](https://github.com/RSGInc/DaySim/tree/develop) trigger a new Azure build on the test server. Azure pulls the updated DaySim code and builds the executable.
   - Azure also pulls the test data from each of the [region specific private test repositories](#regions-automatically-tested). This data persists on the test server and is updated only when Git detects a change.
   - Each test region job is then run/tested in parallel by different agents.
