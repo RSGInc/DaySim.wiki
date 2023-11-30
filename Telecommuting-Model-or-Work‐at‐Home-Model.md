@@ -1,5 +1,3 @@
-# Telecommute or Work-at-Home Model
-
 The Work Location model that predicts each worker’s usual work parcel already predicts workers who always work from home (the usual work parcel is the home parcel). Prior to this project, however, DaySim did not have a way to predict workers who have an out-of-work place but still choose to do paid work at home during the simulated weekday. The model could predict that a workers would not make a work tour to the usual workplace, but working at home was treated no differently than other reasons for not going to work, (a sick day, on vacation, scheduled day off, etc.). 
  
 The 2018 SACOG survey asked each worker at the end of each day how many hours of paid work the person had done at home during that day, regardless of whether that person had (also) commuted to work on that day or not.  Figure 1 shows the unweighted distribution of responses to that question.  About 80% of full-time and part-time workers with out-of-home workplaces did no paid work at home, while only 35% of those whose workplace is the home parcel did no paid work there on that day.
