@@ -28,4 +28,17 @@ The code for the new Work at Home choice model was programmed as a “pre-model�
 In model application the outcome from the Work at Home model is written to the Person-Day file in the “workathome” field. A value of 0 indicates that the person does not work at home, while any value greater than 0 indicates that the person does work at home for more than the threshold number of hours. 
 
 ## Impact on Individual Day Pattern Model
-The IndividualPersonDayPattern model has several new variables using the outcome from the new Work at Home model. These new variables are highlighted in yellow on the worksheet.  The most important variable is 134-W-WATHOME which has a coefficient of -1.21 and a t-statistic of -16.6. This indicates that those who work at home for more than 2.5 hours in the day are much less likely to make any work tours. This can be compared to variable 124-W-WAHOME which applies to people whose usual work parcel is the home parcel. That coefficient is more negative (-2.66) but with a similar t-statistic (-16.1).  Other key new variables are 834-T-WATHOME (0.272 with t-statistic of 2.3) and 934-I-WATHOME (-0.191 with t-statistic of -1.6). These two variables indicate that those who work at home may make more home-based tours (somewhat offsetting the negative coefficients on most of the purpose-specific variables) but with fewer intermediate stops per tour.
+The IndividualPersonDayPattern model has several new variables using the outcome from the new Work at Home model. These new variables are presented in Table 2. The most important variable is 134-W-WATHOME which has a coefficient of -1.21 and a t-statistic of -16.6. This indicates that those who work at home for more than 2.5 hours in the day are much less likely to make any work tours. This can be compared to variable 124-W-WAHOME which applies to people whose usual work parcel is the home parcel. That coefficient is more negative (-2.66) but with a similar t-statistic (-16.1).  Other key new variables are 834-T-WATHOME (0.272 with t-statistic of 2.3) and 934-I-WATHOME (-0.191 with t-statistic of -1.6). These two variables indicate that those who work at home may make more home-based tours (somewhat offsetting the negative coefficients on most of the purpose-specific variables) but with fewer intermediate stops per tour.
+
+**Table 2. New Variables in Individual Day Pattern Model**
+| **Variable** | **Coeff.** | **T-Stat.** | **Description/Alternative** |
+| --- | --- | --- | --- |
+| W-WATHOME | -1.21 | -16.6 | workPurposeConstant * WorkAtHomeDuringTheDay|
+| S-WATHOME |0.533  | 1.3 | schoolPurposeConstant* WorkAtHomeDuringTheDay|
+| E-WATHOME | -0.127| -1.4 | escortPurposeConstant* WorkAtHomeDuringTheDay|
+| P-WATHOME |-0.128 | -1.7| personBusinessPurposeConstant* WorkAtHomeDuringTheDay|
+| H-WATHOME |-0.154 | -2 | shopPurposeConstant* WorkAtHomeDuringTheDay|
+| M-WATHOME |-0.0524|	-0.7| mealPurposeConstant* WorkAtHomeDuringTheDay|
+| D-WATHOME |-0.0958|	-1.2 | socialOrRecreationPurposeConstant* WorkAtHomeDuringTheDay|
+| T-WATHOME | 0.272 |  2.3 | LN(max(1, number of tour purposes) * WorkAtHomeDuringTheDay|
+| I-WATHOME | -0.191| -1.6 | LN(max(1, number of stop purposes) * WorkAtHomeDuringTheDay|
