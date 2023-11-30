@@ -3,18 +3,21 @@ The Work Location model that predicts each worker’s usual work parcel already 
 The 2018 SACOG survey asked each worker at the end of each day how many hours of paid work the person had done at home during that day, regardless of whether that person had (also) commuted to work on that day or not.  Figure 1 shows the unweighted distribution of responses to that question.  About 80% of full-time and part-time workers with out-of-home workplaces did no paid work at home, while only 35% of those whose workplace is the home parcel did no paid work there on that day.
 
 Figure 1: Hours doing paid work at home on survey day by worker type
+![image](images/figure1_telecommute.PNG)
 
 Another 7% or so of full-time and part-time workers worked at home only or 1 or 2 hours. For those who worked at home more than two hours, the most common answers were 8 or 9 hours for full-time workers and those whose usual workplace is at home, but a much flatter distribution for part-time workers. 
 
 Many of the workers with out-of-home workplaces who reported doing paid work at home also commuted to the usual workplace on the same day.  Table 1 shows that for those who worked at home for 0-2 hours, over 50% made commute tours on that day—similar to the overall percentage of 56.7%.  For those who worked at home for 3 or more hours, only about one-third made commute tours to the usual workplace, with the values all quite similar ranging from 26.8% to 37.7%. Based on this result, a threshold of 2.5 hours was used for the binary “Work at Home” choice model, with those working 3 or more hours at home choosing the “work at home” alternative. 
 
 Table 1: Fraction of workers commuting to usual workplace by hours worked at home (unweighted)
+![image](images/table1_telecommute.PNG)
 
 An important feature of the work-at-home model (or telecommute model) is that it only predicts whether workers with out-of-home usual workplaces choose to work at home for 3+ hours on the simulated day. It does not directly predict whether that person (also) makes a commute tour or other type of work tour on that day. That is done indirectly in DAYSIM by using the prediction from the Work at Home model as an input to the Individual Person Day Pattern Model that predicts whether a person makes tours and/or extra stops for various travel purposes. Note that this is the same way that “work from home” (usual work parcel = home parcel) is handled in the Individual Person Day Pattern Model but using separate variables for “work at home” versus “work from home”. This two-stage method of predicting teleworking provides greater flexibility in applying the models and is consistent with how the survey data was collected.  
 
 The Work at Home model was estimated as a binary logit model using 9,221 worker-weekday observations (excluding workers whose usual work parcel is the home parcel).  In 1,180 (12.8%) of the cases, the person chose to do paid work at home for more than 2.5 hours.  The estimated coefficients are shown in Table 2. Part-time workers were somewhat less likely to work at home relative to full-time workers, while those in households with income below $50,000 (roughly 35,000 in year 2000 $), with income above $150,000, with no vehicles, and with at least one non-working adult and at least one child under age 18 were somewhat more likely to work at home. 
 
 Table 2: Estimation results for the Work at Home model
+![image](images/table2_telecommute.PNG)
 
 The rest of the vehicles in the model are based on the distribution of employment at the worker’s usual work parcel interacted with the worker’s household income (above or below $50,000).  With the fraction of service jobs used as the base category, those whose work parcels have high fractions of medical, government, or retail/food service jobs were somewhat less likely to work at home. For most employment types, those with incomes above $50,000 were more likely to work from home.  For industrial and office jobs, the coefficients have different signs depending on income level.  
 These results are generally consistent with findings elsewhere about what types of workers were most likely to work from home prior to the COVID-19 pandemic.  These patterns may change post-pandemic, and the model provides the flexibility to adjust the coefficients to represent different future telework scenarios.     
