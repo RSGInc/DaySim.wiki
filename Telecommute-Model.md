@@ -43,7 +43,8 @@ The IndividualPersonDayPattern model has several new variables using the outcome
 | I-WATHOME | -0.191| -1.6 | LN(max(1, number of stop purposes) * WorkAtHomeDuringTheDay|
 
 ## Implementation
-The code for the new Work at Home choice model was programmed as a “pre-model” to the Individual Person Day Pattern Model, in the same was as the Automated Vehicle (AV) choice model had been programmed as a “pre-model” to the Auto Ownership model.  This means that the coefficients to the model are input via new entries in the properties configuration file rather than as a separate coefficient (.F12) file. 
+The code for the new Work at Home choice model was programmed as a “pre-model” to the Individual Person Day Pattern Model, in the same was as the Automated Vehicle (AV) choice model had been programmed as a “pre-model” to the Auto Ownership model.  This means that the coefficients to the model are input via new entries in the properties configuration file rather than as a separate coefficient (.F12) file. However, there does need to be a single line added to the IndividualPersonDayPatternModel F12 coefficient file with coefficient 1.0...it looks like
+20 X-WKATHOME T 1.0 0
 
 ## Model Output
 In model application the outcome from the Work at Home model is written to the Person-Day file in the “workathome” field. A value of 0 indicates that the person does not work at home, while any value greater than 0 indicates that the person does work at home for more than the threshold number of hours. 
